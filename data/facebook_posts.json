@@ -1,146 +1,216 @@
 {
- "generated_at": "2026-11-29T22:53:50.274157+00:00",
+ "generated_at": "2026-11-30T22:54:39.869277+00:00",
  "items": [
   {
-   "id": "2608876209537683",
+   "id": "2610747549350549",
    "group_id": "vnjug",
    "group_name": "Vietnam Java User Group",
-   "title": "Skills over MCP. Nếu bạn đang quan tâm MCP (Model Context Protocol) thì mấy ngày nay chắc bạn cũng thấy cộng đồng tech nhắc liên t",
-   "content": "Skills over MCP. Nếu bạn đang quan tâm MCP (Model Context Protocol) thì mấy ngày nay chắc bạn cũng thấy cộng đồng tech nhắc liên tục tới 4 cái tên Elicitation, Tasks, Skills, File Uploads mỗi khi nói về MCP đúng không? Lý do là nhân dịp tròn 2 năm ra mắt chuẩn MCP (24/11/2026), Anthropic vừa tung ra một đợt nâng cấp lớn, chính thức đưa loạt thành phần mới này lên Claude và Claude Code.\n\nNếu chúng ta nhìn lại từ ngày đầu tiên để dễ hình dung bức tranh tổng thể, MCP đã thay đổi rất nhiều so với phiên bản sơ khai.\n\nHồi mới ra mắt vào tháng 11/2024, kiến trúc của MCP khá gọn nhẹ, tập trung vào 5 khái niệm cốt lõi để kết nối AI với dữ liệu và công cụ:\n• Tools: Các hàm chức năng do server cung cấp để AI chủ động gọi khi cần thực hiện một hành động nào đó (như truy vấn database, gọi API, chỉnh sửa file).\n• Resources: Các nguồn dữ liệu hoặc ngữ cảnh (file, log, tài liệu...) mà server mở ra để client đọc và đính kèm vào cuộc hội thoại cho AI tham chiếu.\n• Prompts: Các mẫu câu lệnh hoặc quy trình dựng sẵn từ phía server, giúp người dùng chủ động chọn và kích hoạt nhanh các tác vụ lặp lại.\n• Roots: Cơ chế phía client dùng để khai báo giới hạn phạm vi thư mục hoặc URI mà server được phép truy cập, giúp khoanh vùng dữ liệu an toàn.\n• Sampling: Cơ chế cho phép MCP server gửi yêu cầu ngược lại phía client để nhờ LLM sinh văn bản hoặc suy luận giúp, mà không cần server phải tự quản lý model hay API key riêng.\n\nĐến hiện tại, với chuẩn MCP 07/2026 (và hệ thống các extension mở rộng) được Anthropic chia sẻ trong bài viết mới nhất, MCP đã tiến hóa để phục vụ các hệ thống agent chạy thực tế ở quy mô production. Lúc này chúng ta có thêm loạt khái niệm mới, giúp AI tương tác với một MCP server gần giống như đang làm việc với một agent khác:\n• Skills (Skills over MCP): Cho phép server đóng gói và gửi kèm các \"cẩm nang\" hướng dẫn sử dụng (best practices, quy trình từng bước hoặc playbook riêng của tổ chức) ngay bên cạnh tools; AI chỉ tải khi cần dùng để tiết kiệm context và người dùng không phải cài đặt rời bên ngoài.\n• Tasks: Cho phép server nhận và chạy ngầm (background) các tác vụ tốn nhiều thời gian hoặc cả một vòng lặp agent độc lập, trong khi AI vẫn tiếp tục làm việc khác và quay lại lấy kết quả khi xử lý xong.\n• Elicitation: Cho phép server tạm dừng giữa chừng một lời gọi hàm để hỏi thêm thông tin hoặc xin người dùng xác nhận thông qua form hoặc link (ví dụ xác nhận chi phí, nhập tên repo trước khi xóa), sau đó mới chạy tiếp.\n• File Uploads: Hỗ trợ gửi trực tiếp các tệp tin (PDF, bảng tính, hình ảnh...) từ phía client sang MCP server mà không cần nhồi nội dung tệp đi qua context window của model.\n• MCP Apps: Extension cho phép nhúng thẳng các giao diện tương tác (UI) đầy đủ vào ngay bên cạnh khung chat hoặc mở toàn màn hình để người dùng thao tác trực tiếp.\n• Enterprise Managed Auth: Extension giúp admin trong doanh nghiệp cấp quyền kết nối các MCP server tập trung một lần, để các thành viên khác tự động kết nối và sử dụng.\n• Stateless Spec: Kiến trúc cốt lõi của chuẩn MCP mới hoạt động phi trạng thái (stateless), giúp lập trình viên dễ xây dựng server, dễ mở rộng (scale) và giữ hệ thống ổn định hơn.\n• Tool Search: Cơ chế chỉ nạp định nghĩa của tool vào ngữ cảnh khi thực sự cần đến, giúp giảm hơn 85% lượng token context tiêu thụ khi phải kết nối cùng lúc nhiều server.\n\nTrong đợt công bố ngày 24/11 vừa rồi, Anthropic đã chính thức hiện thực hóa các thành phần trên vào Claude và Claude Code: Tasks và Elicitation đã chạy chính thức (GA), Skills over MCP mở Public Beta (có sự tham gia sớm của Shopify, HubSpot, Atlassian...), còn File Uploads cũng đang chuẩn bị được triển khai dần. Đó là lý do mấy hôm nay cả 4 từ khóa này liên tục phủ sóng trên newsfeed của chúng ta.\n\nMình để link bài viết gốc của Anthropic ở dưới comment cho bạn nào muốn đọc sâu hơn về cách họ áp dụng thực tế nhé!\n\n#MCP #ModelContextProtocol #Anthropic #Claude #ClaudeCode #AIAgents #AIEngineering",
-   "url": "https://facebook.com/groups/vnjug/permalink/2608876209537683/",
-   "published_at": "2026-11-29T01:00:13+00:00",
-   "reactions": 22,
-   "comments_count": 2,
+   "title": "Xin chào các bạn, tiếp tục với Series về Devops dành cho backend developer. Hôm nay mình sẽ hướng dẫn các bạn cách dựng và cấu hìn",
+   "content": "Xin chào các bạn, tiếp tục với Series về Devops dành cho backend developer. Hôm nay mình sẽ hướng dẫn các bạn cách dựng và cấu hình dashboard Granafa với Prometheus để xây dựng những dashboard chuyên nghiệp hữu ích và đẹp mắt, giúp các bạn có thể theo dõi và hiểu sâu về trạng thái của hệ thống. \n\nLink dưới comment",
+   "url": "https://facebook.com/groups/vnjug/permalink/2610747549350549/",
+   "published_at": "2026-11-30T13:41:40+00:00",
+   "reactions": 10,
+   "comments_count": 1,
+   "top_comments": []
+  },
+  {
+   "id": "3272726326392798",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "Làng nghề coder :3",
+   "content": "Làng nghề coder :3 \n\n#j2team_relax //Cre: ETA-World 0212",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3272726326392798/",
+   "published_at": "2026-11-30T15:59:49+00:00",
+   "reactions": 689,
+   "comments_count": 25,
+   "top_comments": []
+  },
+  {
+   "id": "3272515463080551",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "Đồ chơi nhập môn cho ae Microduck",
+   "content": "Đồ chơi nhập môn cho ae Microduck\nTại sự kiện NVIDIA GTC Berlin diễn ra ngày 21/10/2026, CEO Jensen Huang đã đưa 4 chú robot này lên sân khấu để minh họa thực tế cho kỷ nguyên AI vật lý (Physical AI) và quy trình huấn luyện robot từ môi trường mô phỏng ra đời thực.\n\nKỷ nguyên AI vật lý nó kinh khủng đến mức người ta không dám phát triển nhanh sợ không làm chủ được những thứ mình tạo ra\n\nKhi nhận lệnh đi ngủ, 3 robot nằm xuống ngay, nhưng 1 con chần chừ cần nhắc lại và một con khác quay nhầm hướng cho đến khi Jensen Huang nhắc \"chú ý\". Sự vụng về tự nhiên này lại tạo hiệu ứng lan truyền mạnh mẽ, giúp lượng đặt hàng trước (pre-order) của Microduck vượt mốc 20.000 đơn chỉ sau một đêm.\n\n#j2team_share",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3272515463080551/",
+   "published_at": "2026-11-30T12:42:07+00:00",
+   "reactions": 296,
+   "comments_count": 8,
+   "top_comments": []
+  },
+  {
+   "id": "3272361866429244",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "Hi J2Team community,",
+   "content": "Hi J2Team community,\n## **Ai làm dev chắc từng bị: lệnh đã chạy cả chục lần mà tới lúc cần thì không nhớ nổi, lục history mãi không ra. ĐẶc BIỆT LÀ AE DEVOPS, BE, ...**\n\nXong rồi anh em tìm lại lệnh đó ở đâu vậy? Lục shell history? Kéo lại tin nhắn Slack tự gửi cho mình? Hay mở một file .txt nào đó vứt ngoài desktop từ đời nào 😆\n\nEm có làm một app nhỏ tên **Posthaste** để giải quyết vụ này: bấm một phím tắt (shortcut) là mở ghi chú của dự án, lệnh dán vào thì có nút copy sẵn. Mọi thứ đi qua phím tắt, keyboard-first, cho anh em dev cần quản lý to-do, commands và ghi chú hằng ngày mà **không phải đụng chuột**.\n\nNgoài vụ lưu lệnh, app còn làm được mấy thứ này:\n* Ghi to-do nhanh: bấm phím tắt ở bất cứ đâu, gõ, Enter là lưu, cửa sổ tự ẩn và trả lại đúng chỗ đang làm\n* Cửa sổ Today: liếc nhanh việc hôm nay và đã xong bao nhiêu\n* Ghim một việc đang làm lên một thanh nhỏ luôn nổi trên màn hình (bấm F) cho khỏi xao nhãng\n* Đổi giao diện tuỳ ý: màu, font, bo góc, có sẵn nhiều theme\n* Đồng bộ dữ liệu giữa các máy của chính mình, không có server nào giữ dữ liệu của bạn\n* Ghi chú theo dự án, có phân loại (Ops, Setup, Idea…), dán được cả ảnh vào note\n\nDữ liệu để trên máy, không cần tài khoản, miễn phí, mã nguồn mở. Viết bằng Rust nên khá nhẹ, chạy được trên macOS, Windows và Linux.\n\nMọi người xài thử rồi góp ý giúp em nha, chỗ nào khó chịu cứ nói thẳng 🙏, hoặc có thể là contribute trên repo luôn  🚀\nNếu thấy hữu ích thì thả giúp em một star trên GitHub để em có thêm động lực làm tiếp ạ. Thanks J2T community! 🙇\n\nWeb: [[https://posthaste.ink](https://posthaste.ink)](https://posthaste.ink)\nGitHub: [https://github.com/worty76/posthaste](https://github.com/worty76/posthaste)\n\n#j2team_share \n> *Lưu ý nhỏ ‼️: app hiện chưa được ký (unsigned build) vì mình chưa mua chứng chỉ của Apple và Microsoft, nên lần đầu mở máy sẽ cảnh báo. Mọi người chịu khó làm thêm một bước nha: *\n\n*macOS: kéo Posthaste vào Applications, mở Terminal rồi chạy:*\n*xattr -cr /Applications/Posthaste.app*\n*Sau đó mở app như bình thường.*\n\n*Windows: nếu hiện SmartScreen thì bấm \"More info\" → \"Run anyway\".*",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3272361866429244/",
+   "published_at": "2026-11-30T10:09:19+00:00",
+   "reactions": 78,
+   "comments_count": 31,
    "top_comments": [
     {
      "author": "Facebook user",
-     "text": "MCP Tasks và Elicitation trong Claude Code: https://web.facebook.com/share/v/1EhhSv3rhf/",
+     "text": "h có gì nhờ AI nó run command luôn cho nhanh",
      "votes": 0
     },
     {
      "author": "Facebook user",
-     "text": "MCP with Claude: https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+     "text": "người ít dùng mới ko nhớ =))) mà ít dùng thì thì ko cần =)))",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "người chỉ sài cli thấy nó không giúp gì cả :v",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "🤗💯👏",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Hay quá e ơi",
      "votes": 0
     }
    ]
   },
   {
-   "id": "3271494766515954",
+   "id": "3272039683128129",
    "group_id": "j2team.community",
    "group_name": "J2TEAM Community",
-   "title": "j2team_share",
-   "content": "#j2team_share\n#j2team_relax\n\nSiêu viral X > 30 triệu view 🤯 Một người chơi Nhật Bản bí mật chiếm căn cứ quân sự trong GTA 6\n\nBro đang được khen hết lời vì lối chơi khét quá!!",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3271494766515954/",
-   "published_at": "2026-11-29T16:30:28+00:00",
-   "reactions": 211,
-   "comments_count": 15,
-   "top_comments": []
-  },
-  {
-   "id": "3269945386670892",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "Phương án rẻ và an toàn nhất ngăn mấy con páo ra đường dịp cận tết này",
-   "content": "Phương án rẻ và an toàn nhất ngăn mấy con páo ra đường dịp cận tết này\n#j2team_fun",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3269945386670892/",
-   "published_at": "2026-11-28T12:35:55+00:00",
-   "reactions": 984,
-   "comments_count": 116,
-   "top_comments": []
-  },
-  {
-   "id": "3270209939977770",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "j2team_share chia sẻ cho các bác app của một anh dev mà em tìm được trên github. App này giống như kiểu Antigravity hoặc Claude co",
-   "content": "#j2team_share chia sẻ cho các bác app của một anh dev mà em tìm được trên github. App này giống như kiểu Antigravity hoặc Claude code ấy nhưng là bản dành cho mobile. App tên là Antigem khi cài về điện thoại sau đó setup + đăng nhập xong thì các bác có thể tương tác, viết code, tạo app hay làm đủ thứ không khác gì trên pc \n\nhttps://github.com/santoshkurmi/antigem",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3270209939977770/",
-   "published_at": "2026-11-28T16:36:39+00:00",
-   "reactions": 16,
+   "title": "Chào mọi người 👋",
+   "content": "Chào mọi người 👋\n\nMình chia sẻ một công cụ nhỏ bên mình tự làm, tên là Owlet Lens\n\nLúc đầu công ty mình dùng code review của GitHub, nhưng chi phí khá cao. Vì vậy tụi mình tự viết một bản riêng để dùng nội bộ, sau đó quyết định mở mã nguồn.\n\nCách hoạt động: dev mở PR, bot tự chạy trên CI runner của repo (GitHub Actions hoặc self-hosted), đọc diff rồi comment thẳng vào dòng code có vấn đề. Công cụ chạy được với GitHub, GitLab, Bitbucket và Azure DevOps. Cái này tất nhiên chỉ là công cụ thôi, để hoạt động được thì bạn cần gắn API KEY của AI vào. Công cụ hỗ trợ sẵn API KEY của Claude, OpenAI, Gemini, OpenRouter, DeepSêk, ModelStack, nói chung tương đối đầy đủ.\n\nNếu bạn thấy hữu ích, cho mình xin một ⭐ trên repo nhé. Góp ý hoặc báo lỗi cứ để lại comment hoặc mở issue, mình rất cảm ơn.\n\n🔗 https://github.com/openwt-vn/owlet-lens\n\n#j2team_ai #j2team_share",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3272039683128129/",
+   "published_at": "2026-11-30T03:43:52+00:00",
+   "reactions": 27,
    "comments_count": 1,
+   "top_comments": [
+    {
+     "author": "Facebook user",
+     "text": "Api key hơi mắc, bạn làm thêm hỗ trợ chạy gói claude/codex/agy cli cho rẻ :V",
+     "votes": 0
+    }
+   ]
+  },
+  {
+   "id": "3272064763125621",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "j2team_share #j2team_ai",
+   "content": "#j2team_share #j2team_ai\n\nChào mọi người, mình đang làm Thyca, một app open-source chạy cả một nhóm bot AI ngay trên máy mình.\n\nTrong video: mình dạy bot searcher một quy trình làm bản tin AI, nó tự lưu vào bộ nhớ. Sau đó chỉ cần nhắn một câu trong nhóm, searcher tự đi tìm tin, tóm tắt rồi chuyển cho bot march7th đăng lên Discord. Ngoài ra có avatar 2.5D cho từng bot, chọn model riêng, và xem token, chi phí của từng lượt.\n\nRepo: https://github.com/Flowerf19/thyca-ai\nAi rảnh thì vọc thử và góp ý giúp mình nhé, cảm ơn mọi người 🙏",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3272064763125621/",
+   "published_at": "2026-11-30T04:16:27+00:00",
+   "reactions": 14,
+   "comments_count": 12,
    "top_comments": []
   },
   {
-   "id": "3271028529895911",
+   "id": "3271446379854126",
    "group_id": "j2team.community",
    "group_name": "J2TEAM Community",
-   "title": "📣 ĐIỂM TINCHỦ NHẬT (29/11/2026)",
-   "content": "📣 ĐIỂM TINCHỦ NHẬT (29/11/2026)\n\nChào cả nhà J2TEAM Community! Dưới đây là những tin tức công nghệ và an ninh mạng nổi bật nhất trên thế giới để mọi người cùng cập nhật nhé!\n\n#j2team_news #mtdes23 #diemtinsang #news",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3271028529895911/",
-   "published_at": "2026-11-29T08:58:39+00:00",
-   "reactions": 89,
+   "title": "j2team_share #j2team_ai",
+   "content": "#j2team_share #j2team_ai\n\nAgent Standup: theo dõi các agent Claude Code, Codex như một cuộc gọi video, giờ đã có tiếng Việt\n\nChào mọi người, mình là Arthur, một lập trình viên người Pháp, tác giả của Agent Standup. Cuối tuần này có nhiều bạn Việt Nam ghé repo trên GitHub, nên mình đã dịch ứng dụng sang tiếng Việt và muốn chia sẻ với nhóm.\n\nAgent Standup là ứng dụng miễn phí, mã nguồn mở (giấy phép MIT). Nó biến các phiên Claude Code, Codex, Mistral Vibe và Cowork đang chạy trên máy bạn thành một cuộc gọi video trực tiếp: mỗi agent (và sub-agent) là một nhân vật hoạt hình có giọng riêng, cho bạn biết nó đang làm gì, đang chờ ai, và khi nào cần đến bạn. Không cần ngồi canh từng cửa sổ terminal nữa.\n\nPhiên bản 1.51.0 vừa phát hành:\n\n• Giao diện tiếng Việt\n\n• Cuộc gọi được dịch sang tiếng Việt, với giọng đọc tiếng Việt tự nhiên chạy ngay trên máy (chỉ tải về khi bạn đồng ý)\n\nRiêng tư: ứng dụng chỉ đọc các file phiên mà những công cụ này đã ghi sẵn trên máy bạn. Mặc định không gửi gì ra ngoài; phần dịch dùng chính Claude của bạn.\n\nCài đặt:\n\n• VS Code: tìm \"Agent Standup\" trong Extensions\n\n• Terminal: npx @double_geste/agent-standup\n\n• Có ứng dụng cho macOS và plugin cho Claude Code\n\nMã nguồn: https://github.com/Atoll92/agent-standup\n\nTrang web (tiếng Việt): https://agent-standup.com/vi/\n\nBài viết và bản dịch được soạn với sự hỗ trợ của Claude, nên có thể còn chỗ chưa tự nhiên. Thấy câu nào sai cứ góp ý, mình sửa ngay. Cảm ơn mọi người!",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3271446379854126/",
+   "published_at": "2026-11-29T15:44:19+00:00",
+   "reactions": 53,
+   "comments_count": 2,
+   "top_comments": [
+    {
+     "author": "Facebook user",
+     "text": "Note",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "note",
+     "votes": 0
+    }
+   ]
+  },
+  {
+   "id": "3271954533136644",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "🚨 **CẢNH BÁO BẢO MẬT LARAVEL (CVE-2026-114509 - Mức độ: Nghiêm trọng 9.2/10)",
+   "content": "🚨 **CẢNH BÁO BẢO MẬT LARAVEL (CVE-2026-114509 - Mức độ: Nghiêm trọng 9.2/10)**\n\nAnh em dev Laravel đang dùng xác thực API mặc định (`TokenGuard`) kết hợp với MySQL/MariaDB lưu ý cập nhật gấp!\n* **Vấn đề:** Lỗ hổng vượt qua xác thực (Authentication Bypass) do cơ chế ép kiểu (type-coercion) của MySQL/MariaDB khi xử lý token không phải chuỗi (`string`). Kẻ tấn công có thể chiếm quyền tài khoản người dùng mà không cần token hợp lệ (đã có mã khai thác PoC công khai).\n* **Phiên bản ảnh hưởng:** `laravel/framework`bản cũ trước **12.68.0** và **13.29.0** (và các bản `11.x` cũ trước `11.56.1`).\n* **Cách khắc phục:**\n1. Chạy `composer update laravel/framework` để nâng lên bản **12.68.0+** hoặc **13.29.0+**.\n2. Khởi động lại (restart) các queue worker / Octane sau khi update.\n3. Nếu chưa kịp nâng cấp: Bổ sung middleware kiểm tra chặt chẽ dữ liệu đầu vào của token phải là `string`trước khi xác thực.\n\n#j2team_share",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3271954533136644/",
+   "published_at": "2026-11-30T01:59:34+00:00",
+   "reactions": 392,
+   "comments_count": 29,
+   "top_comments": [
+    {
+     "author": "Facebook user",
+     "text": "nổ liên tục",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Mấy project trc làm toàn 7 8, upgrade gì nổi trời :))))",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Login truyền thống thì chắc ksao nhỉ",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Source đang dùng có khi phải cập nhật code🤭",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "cuối năn tranh nhau nổ lỗi :))",
+     "votes": 0
+    }
+   ]
+  },
+  {
+   "id": "3271907719807992",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "📣 ĐIỂM TIN BUỔI SÁNG THỨ HAI (30/11/2026)",
+   "content": "📣 ĐIỂM TIN BUỔI SÁNG THỨ HAI (30/11/2026)\n\nChào buổi sáng cả nhà J2TEAM Community! Chúc mọi người một ngày mới làm việc và học tập tràn đầy năng lượng. Dưới đây là những tin tức công nghệ và an ninh mạng nổi bật nhất trên thế giới sáng nay để mọi người cùng cập nhật nhé!\n\n#j2team_news #mtdes23 #diemtinsang #news",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3271907719807992/",
+   "published_at": "2026-11-30T00:58:08+00:00",
+   "reactions": 110,
+   "comments_count": 2,
+   "top_comments": []
+  },
+  {
+   "id": "2712793529178037",
+   "group_id": "machinelearningcoban",
+   "group_name": "Forum Machine Learning cơ bản",
+   "title": "",
+   "content": "",
+   "url": "https://facebook.com/groups/machinelearningcoban/permalink/2712793529178037/",
+   "published_at": "2026-11-29T14:43:16+00:00",
+   "reactions": 3,
    "comments_count": 0,
    "top_comments": []
   },
   {
-   "id": "3269979553334142",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "Hôm nay đang làm task, mở Cloudflare ra thì thấy bug này thú vị phết. Đố ae biết tại sao màn hình lại nháy nháy kiểu vậy và chỉ xả",
-   "content": "Hôm nay đang làm task, mở Cloudflare ra thì thấy bug này thú vị phết. Đố ae biết tại sao màn hình lại nháy nháy kiểu vậy và chỉ xảy ra khi chiều rộng màn hình ở 1 mức nhất định 😄\n[#j2team_relax](https://www.facebook.com/hashtag/j2team_relax)",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3269979553334142/",
-   "published_at": "2026-11-28T13:08:20+00:00",
-   "reactions": 173,
-   "comments_count": 25,
-   "top_comments": []
-  },
-  {
-   "id": "3270562599942504",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "j2team_share #j2team_relax",
-   "content": "#j2team_share #j2team_relax\nTrên GitHub có dự án Trung Quốc tên ex-skill, 6.600 sao, slogan nghe rất thơ: \"Mỗi cuộc chia tay đều xứng đáng có một chỗ yên nghỉ nhẹ nhàng\"\n\nCách nó chạy:\n> Đưa vào tin nhắn cũ, ảnh, bài đăng mạng xã hội, cộng thêm vài dòng tự kể (người yêu đầu, quen 3 năm, hay gửi voice lúc 2h sáng...)\n>  Nó tạo ra một AI nói chuyện y như người đó: đúng câu cửa miệng, đúng kiểu rep tin, nhớ cả mấy chỗ hai đứa từng đi\n>  Có chế độ \"ôn kỷ niệm\", nói \"người đó không nói vậy đâu\" là nó tự sửa\n>  Và có cả lệnh /let-go: xoá người yêu cũ một cách nhẹ nhàng :)))\n\nVí dụ trong chính README của dự án:\n> Bạn: \"Tự nhiên thấy nhớ em\"\n> AI: \"...ừ. Đi ngủ đi\" \n\nCái này có gọi là lấy đọc trị độc ? :)) \n\nNguồn: Nhật Dương",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3270562599942504/",
-   "published_at": "2026-11-28T23:42:51+00:00",
-   "reactions": 1082,
-   "comments_count": 114,
-   "top_comments": []
-  },
-  {
-   "id": "2712517919205598",
+   "id": "2713463555777701",
    "group_id": "machinelearningcoban",
    "group_name": "Forum Machine Learning cơ bản",
-   "title": "Mình có làm 1 Extension nhỏ nhỏ để các bạn chưa nghe tốt tiếng anh có thể dùng để xem các khóa học tiếng anh, các chia sẻ của nhữn",
-   "content": "Mình có làm 1 Extension nhỏ nhỏ để các bạn chưa nghe tốt tiếng anh có thể dùng để xem các khóa học tiếng anh, các chia sẻ của những người nổi tiếng về công nghệ và kinh tế .\n\n--> [https://github.com/HThiuhiu/live-translate]\n\n<Mọi người dùng cho em xin  1🌟  trên GitHub với ạ >\n\nLive Translate nghe tiếng Anh đang phát trên máy(YouTube, khoá học online, họp trực tuyến...) --> dịch --> đọc tiếng Việt.\n Người nói dứt câu khoảng 1-2 giây là có tiếng Việt.\n\n-- Mình đã cố tối ưu để khớp với khung hình nhất.\n\n Nhờ mọi người\n\n1. Dùng thử. Gặp lỗi thì mở Issue trên GitHub, mình sửa nhanh.\n\n2. Thấy hữu ích thì cho mình xin 1🌟  trên GitHub, để nhiều người biết tới hơn.\n\n3. Ai có máy yếu hơn thì báo mình app chạy có mượt không. Đây là phần mình cần nhất.\n\n [https://github.com/HThiuhiu/live-translate]\n\nCài: tải về, chạy 1 lệnh (hướng dẫn từng bước trong README).\n\nThanks to:\n\n NVIDIA (Parakeet), \n\nnhóm quickmt và Phạm Nguyễn Ngọc Bảo (VieNeu-TTS). App đứng trên vai các model mở này.",
-   "url": "https://facebook.com/groups/machinelearningcoban/permalink/2712517919205598/",
-   "published_at": "2026-11-29T09:37:03+00:00",
-   "reactions": 6,
+   "title": "các bác ơi, em có tấm hình ghép nối như thế này bằng phương pháp xoay nhưng cảm giác không được liền mạch cho lắm, màu sắc cũng kh",
+   "content": "các bác ơi, em có tấm hình ghép nối như thế này bằng phương pháp xoay nhưng cảm giác không được liền mạch cho lắm, màu sắc cũng không đồng đều nhau. Có cách làm tốt hơn không ạ?",
+   "url": "https://facebook.com/groups/machinelearningcoban/permalink/2713463555777701/",
+   "published_at": "2026-11-30T04:38:06+00:00",
+   "reactions": 2,
    "comments_count": 0,
    "top_comments": []
   },
   {
-   "id": "2712294432561280",
-   "group_id": "machinelearningcoban",
-   "group_name": "Forum Machine Learning cơ bản",
-   "title": "Hi mọi người, hiện tại mình đang làm AI Engineer, tập trung vào các giải pháp tự động hóa tại một công ty lớn ở Việt Nam. Trước đâ",
-   "content": "Hi mọi người, hiện tại mình đang làm AI Engineer, tập trung vào các giải pháp tự động hóa tại một công ty lớn ở Việt Nam. Trước đây, mình cũng có kinh nghiệm mentor và hỗ trợ các bạn K3 trong công ty về fine-tuning model.\n\nGần đây, mình đang tập trung nghiên cứu một hướng khá thú vị: liệu LLM có thực sự hiểu được logic bên trong mạng neural thông qua các weights, hay chỉ đang nhận diện và ghi nhớ những pattern quen thuộc.\n\nNgoài ra, mình cũng đang tìm hiểu thêm về World Models và một số hướng nghiên cứu liên quan, dù hiện tại vẫn đang trong quá trình khám phá.\n\nNếu bạn nào có cùng mối quan tâm hoặc hứng thú với những chủ đề này, hãy cho mình contact để chúng ta có thể kết nối và trao đổi thêm nhé!",
-   "url": "https://facebook.com/groups/machinelearningcoban/permalink/2712294432561280/",
-   "published_at": "2026-11-29T04:41:04+00:00",
-   "reactions": 91,
-   "comments_count": 19,
-   "top_comments": []
-  },
-  {
-   "id": "1520218376681338",
+   "id": "1521376796565496",
    "group_id": "vgu.tech.alumni",
    "group_name": "VGU Tech Alumni",
-   "title": "Smart phone gập mỏng nhất của Huawei từ trước tới nay: mở ra chỉ 4,2mm! Anh em xem có đáng chờ về VN không? #TechDailyVN #Huawei #",
-   "content": "Smart phone gập mỏng nhất của Huawei từ trước tới nay: mở ra chỉ 4,2mm! Anh em xem có đáng chờ về VN không? #TechDailyVN #Huawei #MateX8",
-   "url": "https://facebook.com/groups/vgu.tech.alumni/permalink/1520218376681338/",
-   "published_at": "2026-11-29T02:23:16+00:00",
+   "title": "98% số code Simon Willison viết trong 6 tháng qua là do agent viết. Vậy mà ông nói chưa bao giờ thấy công việc vất vả như bây giờ.",
+   "content": "98% số code Simon Willison viết trong 6 tháng qua là do agent viết. Vậy mà ông nói chưa bao giờ thấy công việc vất vả như bây giờ. 🤯\n\nSimon có 27 năm trong nghề, là người đồng sáng lập Django và tác giả Datasette. Cuối tuần qua, trên podcast của Lenny Rachitsky, ông kể lại một năm làm việc cùng coding agent (agent tự viết, chạy và sửa code). Có vài ý Admin thấy rất đáng để anh chị đọc chậm.\n\n📌 NHỮNG GÌ SIMON KỂ\n\n🔹 Với một số việc, ông tự tin nói tốc độ tăng khoảng 50 lần. Lý do: lập trình vốn là vòng lặp viết, chạy thử, sửa, và agent chạy vòng lặp cực giỏi.\n\n🔹 Nhưng việc không dễ hơn, chỉ nhanh hơn. Ông mượn câu của tay đua xe đạp Greg LeMond: \"Không bao giờ dễ hơn đâu, bạn chỉ nhanh hơn thôi.\"\n\n🔹 Những phần việc nhẹ nhàng như ngồi cả buổi chiều dọn test, refactor (sắp xếp lại code) đã biến mất, vì agent làm trong 30 giây. Phần còn lại cho người là các quyết định \"chịu lực\": sai một cái là cả hệ thống lệch theo.\n\n🔹 Công việc giờ giống làm quản lý: giao việc, hỏi lại, kiểm tra. Ông để ý những người bạn đang làm tốt nhất với agent thường từng có kinh nghiệm quản lý.\n\n🔹 Ông gọi cảm giác hụt hẫng khi kỹ năng bản thân tự hào bị agent làm thay là \"Deep Blue\". Ông cũng thừa nhận dạo này ngủ không ngon vì có quá nhiều \"đĩa đang quay\" cùng lúc.\n\n💡 ADMIN NGHĨ GÌ\n\nĐây là phần ít được nói khi bàn về năng suất AI. Agent không xóa việc khó, nó dồn việc khó về phía người.\n\nTrước đây một ngày có vài tiếng suy nghĩ căng và nhiều tiếng làm việc \"thở được\". Giờ có thể cả ngày chỉ toàn ra quyết định. Nên câu hỏi không chỉ là \"team nhanh hơn bao nhiêu\", mà còn là \"cuối ngày người trong team còn đủ sức quyết định tốt không\".\n\n✅ VÀI CÁCH ÁP DỤNG\n\n1️⃣ Giới hạn số agent chạy song song. Bắt đầu với 2 đến 3 luồng, chỉ tăng khi vẫn review kịp.\n2️⃣ Ghi lại quyết định lớn trong 3 dòng: chọn gì, vì sao, bỏ gì. Đồng đội và agent đều đọc lại được.\n3️⃣ Gom quyết định khó vào lúc đầu óc tỉnh nhất, để việc chạy dài cho agent vào lúc khác.\n4️⃣ Học kỹ năng quản lý: giao việc rõ, có tiêu chí \"xong\", hỏi lại khi kết quả lạ.\n5️⃣ Chừa thời gian nghỉ thật. Lúc chờ agent chạy không nhất thiết phải mở thêm việc mới.\n\n👥 THEO VAI TRÒ\n\n🔹 EM/Tech Lead: theo dõi cả mức quá tải của team, không chỉ số PR.\n🔹 PM/BA: yêu cầu càng rõ, dev càng đỡ phải đoán và quyết định thay.\n🔹 Sinh viên/Junior: Simon nghĩ có thể chính junior đang gặp khó nhất lúc này. Hãy luyện khả năng phán đoán (vì sao chọn cách này), không chỉ luyện tốc độ.\n\n❓ Từ khi dùng AI để code, anh chị thấy công việc NHẸ hơn hay MỆT hơn? Trả lời 1 chữ thôi.\n\nNguồn ở bình luận đầu tiên 👇\n\n#AIEngineering #CodingAgent #SoftwareEngineering #DeveloperLife #AIEngineeringVietnam",
+   "url": "https://facebook.com/groups/vgu.tech.alumni/permalink/1521376796565496/",
+   "published_at": "2026-11-30T05:30:29+00:00",
    "reactions": 0,
-   "comments_count": 0,
-   "top_comments": []
-  },
-  {
-   "id": "1520187946684381",
-   "group_id": "vgu.tech.alumni",
-   "group_name": "VGU Tech Alumni",
-   "title": "Khi sử dụng #Agent, rủi ro cốt lõi lớn nhất không phải là ảo giác hay sai sót của AI, mà là việc con người từ bỏ tư duy.",
-   "content": "Khi sử dụng #Agent, rủi ro cốt lõi lớn nhất không phải là ảo giác hay sai sót của AI, mà là việc con người từ bỏ tư duy.\n\nKhi con người ngừng suy nghĩ và giao toàn quyền cho AI, họ sẽ tích tụ rất nhiều \"nợ nhận thức\" và những thứ vận hành như hộp đen.\n\nNhưng xét từ góc độ công việc, chỉ cần mục tiêu cuối cùng, hay nói cách khác là năng lực của sản phẩm, đạt được như kỳ vọng thì cũng được, vì muốn kiểm soát càng nhiều thì mức độ tăng hiệu suất nhờ sử dụng Agent thực ra lại càng thấp. Trong khi đó, năng lực chuyên môn của chúng ta lại dần suy giảm qua từng lần từ bỏ tư duy.\n\nGiờ đây, một số điểm đồng thuận của mọi người đã khá rõ ràng. Điểm nghẽn trong kỹ thuật đã chuyển từ việc viết #code sang kiểm thử, sang xác minh.\n\nNăng lực của con người vẫn nên tập trung vào hai hướng:\n\n1. Trước khi bắt tay vào làm, xác định vấn đề, xác định phương án; sau khi công việc kết thúc, sau khi viết code xong, xác định tiêu chí nghiệm thu, xác định các bài kiểm thử đầu-cuối, xác định một số bằng chứng thực tế để nghiệm thu.\n\n2. Việc thực hiện và kiểm soát có thể giao cho AI, nhưng trách nhiệm thì không thể thuê ngoài. Nhất định phải có người chịu trách nhiệm, đứng ra xác nhận cho sản phẩm đầu ra của mô hình, cho sản phẩm đầu ra của #AI.",
-   "url": "https://facebook.com/groups/vgu.tech.alumni/permalink/1520187946684381/",
-   "published_at": "2026-11-29T01:36:00+00:00",
-   "reactions": 9,
    "comments_count": 0,
    "top_comments": []
   }
