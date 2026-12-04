@@ -1,215 +1,276 @@
 {
- "generated_at": "2026-11-30T22:54:39.869277+00:00",
+ "generated_at": "2026-12-03T22:53:53.014423+00:00",
  "items": [
   {
-   "id": "2610747549350549",
-   "group_id": "vnjug",
-   "group_name": "Vietnam Java User Group",
-   "title": "Xin chào các bạn, tiếp tục với Series về Devops dành cho backend developer. Hôm nay mình sẽ hướng dẫn các bạn cách dựng và cấu hìn",
-   "content": "Xin chào các bạn, tiếp tục với Series về Devops dành cho backend developer. Hôm nay mình sẽ hướng dẫn các bạn cách dựng và cấu hình dashboard Granafa với Prometheus để xây dựng những dashboard chuyên nghiệp hữu ích và đẹp mắt, giúp các bạn có thể theo dõi và hiểu sâu về trạng thái của hệ thống. \n\nLink dưới comment",
-   "url": "https://facebook.com/groups/vnjug/permalink/2610747549350549/",
-   "published_at": "2026-11-30T13:41:40+00:00",
-   "reactions": 10,
-   "comments_count": 1,
-   "top_comments": []
-  },
-  {
-   "id": "3272726326392798",
+   "id": "3276660435999387",
    "group_id": "j2team.community",
    "group_name": "J2TEAM Community",
-   "title": "Làng nghề coder :3",
-   "content": "Làng nghề coder :3 \n\n#j2team_relax //Cre: ETA-World 0212",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3272726326392798/",
-   "published_at": "2026-11-30T15:59:49+00:00",
-   "reactions": 689,
-   "comments_count": 25,
-   "top_comments": []
-  },
-  {
-   "id": "3272515463080551",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "Đồ chơi nhập môn cho ae Microduck",
-   "content": "Đồ chơi nhập môn cho ae Microduck\nTại sự kiện NVIDIA GTC Berlin diễn ra ngày 21/10/2026, CEO Jensen Huang đã đưa 4 chú robot này lên sân khấu để minh họa thực tế cho kỷ nguyên AI vật lý (Physical AI) và quy trình huấn luyện robot từ môi trường mô phỏng ra đời thực.\n\nKỷ nguyên AI vật lý nó kinh khủng đến mức người ta không dám phát triển nhanh sợ không làm chủ được những thứ mình tạo ra\n\nKhi nhận lệnh đi ngủ, 3 robot nằm xuống ngay, nhưng 1 con chần chừ cần nhắc lại và một con khác quay nhầm hướng cho đến khi Jensen Huang nhắc \"chú ý\". Sự vụng về tự nhiên này lại tạo hiệu ứng lan truyền mạnh mẽ, giúp lượng đặt hàng trước (pre-order) của Microduck vượt mốc 20.000 đơn chỉ sau một đêm.\n\n#j2team_share",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3272515463080551/",
-   "published_at": "2026-11-30T12:42:07+00:00",
-   "reactions": 296,
-   "comments_count": 8,
-   "top_comments": []
-  },
-  {
-   "id": "3272361866429244",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "Hi J2Team community,",
-   "content": "Hi J2Team community,\n## **Ai làm dev chắc từng bị: lệnh đã chạy cả chục lần mà tới lúc cần thì không nhớ nổi, lục history mãi không ra. ĐẶc BIỆT LÀ AE DEVOPS, BE, ...**\n\nXong rồi anh em tìm lại lệnh đó ở đâu vậy? Lục shell history? Kéo lại tin nhắn Slack tự gửi cho mình? Hay mở một file .txt nào đó vứt ngoài desktop từ đời nào 😆\n\nEm có làm một app nhỏ tên **Posthaste** để giải quyết vụ này: bấm một phím tắt (shortcut) là mở ghi chú của dự án, lệnh dán vào thì có nút copy sẵn. Mọi thứ đi qua phím tắt, keyboard-first, cho anh em dev cần quản lý to-do, commands và ghi chú hằng ngày mà **không phải đụng chuột**.\n\nNgoài vụ lưu lệnh, app còn làm được mấy thứ này:\n* Ghi to-do nhanh: bấm phím tắt ở bất cứ đâu, gõ, Enter là lưu, cửa sổ tự ẩn và trả lại đúng chỗ đang làm\n* Cửa sổ Today: liếc nhanh việc hôm nay và đã xong bao nhiêu\n* Ghim một việc đang làm lên một thanh nhỏ luôn nổi trên màn hình (bấm F) cho khỏi xao nhãng\n* Đổi giao diện tuỳ ý: màu, font, bo góc, có sẵn nhiều theme\n* Đồng bộ dữ liệu giữa các máy của chính mình, không có server nào giữ dữ liệu của bạn\n* Ghi chú theo dự án, có phân loại (Ops, Setup, Idea…), dán được cả ảnh vào note\n\nDữ liệu để trên máy, không cần tài khoản, miễn phí, mã nguồn mở. Viết bằng Rust nên khá nhẹ, chạy được trên macOS, Windows và Linux.\n\nMọi người xài thử rồi góp ý giúp em nha, chỗ nào khó chịu cứ nói thẳng 🙏, hoặc có thể là contribute trên repo luôn  🚀\nNếu thấy hữu ích thì thả giúp em một star trên GitHub để em có thêm động lực làm tiếp ạ. Thanks J2T community! 🙇\n\nWeb: [[https://posthaste.ink](https://posthaste.ink)](https://posthaste.ink)\nGitHub: [https://github.com/worty76/posthaste](https://github.com/worty76/posthaste)\n\n#j2team_share \n> *Lưu ý nhỏ ‼️: app hiện chưa được ký (unsigned build) vì mình chưa mua chứng chỉ của Apple và Microsoft, nên lần đầu mở máy sẽ cảnh báo. Mọi người chịu khó làm thêm một bước nha: *\n\n*macOS: kéo Posthaste vào Applications, mở Terminal rồi chạy:*\n*xattr -cr /Applications/Posthaste.app*\n*Sau đó mở app như bình thường.*\n\n*Windows: nếu hiện SmartScreen thì bấm \"More info\" → \"Run anyway\".*",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3272361866429244/",
-   "published_at": "2026-11-30T10:09:19+00:00",
-   "reactions": 78,
-   "comments_count": 31,
+   "title": "CHIA SẺ DANH MỤC HÀNH CHÍNH THÔN, TỔ DÂN PHỐ CỦA 34 TỈNH, THÀNH PHỐ NĂM 2026",
+   "content": "**CHIA SẺ DANH MỤC HÀNH CHÍNH THÔN, TỔ DÂN PHỐ CỦA 34 TỈNH, THÀNH PHỐ NĂM 2026**\n\nSau quá trình sắp xếp đơn vị hành chính và tổ chức lại thôn, tổ dân phố năm 2026, nhiều địa phương đã thực hiện sáp nhập, đổi tên và thành lập mới các đơn vị dân cư trực thuộc xã, phường, đặc khu.\n\nNhằm hỗ trợ mọi người tra cứu, cập nhật địa chỉ và chuẩn hóa dữ liệu, mình xin chia sẻ bộ **Danh mục thôn, tổ dân phố của 34 tỉnh, thành phố trên cả nước**.\n\n**Nội dung dữ liệu:**\n* Danh mục 34 tỉnh, thành phố.\n* Danh mục xã, phường, đặc khu.\n* Danh sách thôn, ấp, bản, buôn, làng, xóm, khóm, khu phố, tổ dân phố...\n* Cập nhật các trường hợp sáp nhập, đổi tên, thành lập mới sau đợt sắp xếp 01/07/2026.\n* Tổng hợp, đối chiếu với các nghị quyết, quyết định, thông báo và phụ lục của địa phương.\n\n**Mục đích sử dụng:**\n* Tra cứu địa chỉ hành chính mới.\n* Chuẩn hóa dữ liệu địa chỉ khách hàng.\n* Cập nhật cơ sở dữ liệu cho website, ứng dụng và phần mềm quản lý.\n* Phục vụ nghiên cứu, thống kê và xây dựng hệ thống thông tin địa lý (GIS).\n\n🔗 **Link dữ liệu:**\n[https://docs.google.com/spreadsheets/d/185BxmSbkVS6Gr0Z6lNc_VhmM0XlsWqDpFjEWLUsfk04/edit](https://docs.google.com/spreadsheets/d/185BxmSbkVS6Gr0Z6lNc_VhmM0XlsWqDpFjEWLUsfk04/edit)\n\n⚠️ **Lưu ý:** Đây là bộ dữ liệu được tổng hợp từ nhiều nguồn, không phải danh mục chính thức do cơ quan nhà nước ban hành. Dữ liệu vẫn đang được rà soát, bổ sung và cập nhật liên tục nên khó tránh khỏi thiếu sót.\n\nRất mong nhận được sự đóng góp của mọi người. Nếu phát hiện địa phương nào còn thiếu, sai tên hoặc chưa cập nhật sau sắp xếp, vui lòng phản hồi và cung cấp nguồn tài liệu đối chiếu để mình hoàn thiện bộ dữ liệu.\n\nHy vọng bộ dữ liệu sẽ giúp mọi người tiết kiệm thời gian tra cứu, tổng hợp và cập nhật thông tin hành chính trên toàn quốc.\n\n#DanhMucHanhChinh #ThonToDanPho #34TinhThanh #SapNhap2026 #DuLieuHanhChinh #OpenData #GIS\n#j2team_share",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3276660435999387/",
+   "published_at": "2026-12-03T15:30:13+00:00",
+   "reactions": 94,
+   "comments_count": 10,
    "top_comments": [
     {
      "author": "Facebook user",
-     "text": "h có gì nhờ AI nó run command luôn cho nhanh",
+     "text": "Dữ liệu này cũ quá thời mới có chính quyền đia phương 2 cấp, mới chính thức các địa phương tiếp tục sáp nhập các thôn, ấp khóm lại rồi, cái này cũng đâu có chính xác đâu.",
      "votes": 0
     },
     {
      "author": "Facebook user",
-     "text": "người ít dùng mới ko nhớ =))) mà ít dùng thì thì ko cần =)))",
+     "text": "Chuẩn bị có đề xuất tách nhập một vài chỗ nữa r bác, lại phải làm chuyến nữa rùi",
      "votes": 0
     },
     {
      "author": "Facebook user",
-     "text": "người chỉ sài cli thấy nó không giúp gì cả :v",
+     "text": "Ui cảm ơn bác, bên em đang cần data này ạ",
      "votes": 0
     },
     {
      "author": "Facebook user",
-     "text": "🤗💯👏",
+     "text": "Cục thống kê cũng có chia sẽ DATA này mà",
      "votes": 0
     },
     {
      "author": "Facebook user",
-     "text": "Hay quá e ơi",
+     "text": "Kể mà có cả dữ liệu trước sáp nhập nữa thì ngon ạ :))",
      "votes": 0
     }
    ]
   },
   {
-   "id": "3272039683128129",
+   "id": "3276598336005597",
    "group_id": "j2team.community",
    "group_name": "J2TEAM Community",
-   "title": "Chào mọi người 👋",
-   "content": "Chào mọi người 👋\n\nMình chia sẻ một công cụ nhỏ bên mình tự làm, tên là Owlet Lens\n\nLúc đầu công ty mình dùng code review của GitHub, nhưng chi phí khá cao. Vì vậy tụi mình tự viết một bản riêng để dùng nội bộ, sau đó quyết định mở mã nguồn.\n\nCách hoạt động: dev mở PR, bot tự chạy trên CI runner của repo (GitHub Actions hoặc self-hosted), đọc diff rồi comment thẳng vào dòng code có vấn đề. Công cụ chạy được với GitHub, GitLab, Bitbucket và Azure DevOps. Cái này tất nhiên chỉ là công cụ thôi, để hoạt động được thì bạn cần gắn API KEY của AI vào. Công cụ hỗ trợ sẵn API KEY của Claude, OpenAI, Gemini, OpenRouter, DeepSêk, ModelStack, nói chung tương đối đầy đủ.\n\nNếu bạn thấy hữu ích, cho mình xin một ⭐ trên repo nhé. Góp ý hoặc báo lỗi cứ để lại comment hoặc mở issue, mình rất cảm ơn.\n\n🔗 https://github.com/openwt-vn/owlet-lens\n\n#j2team_ai #j2team_share",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3272039683128129/",
-   "published_at": "2026-11-30T03:43:52+00:00",
-   "reactions": 27,
-   "comments_count": 1,
-   "top_comments": [
-    {
-     "author": "Facebook user",
-     "text": "Api key hơi mắc, bạn làm thêm hỗ trợ chạy gói claude/codex/agy cli cho rẻ :V",
-     "votes": 0
-    }
-   ]
-  },
-  {
-   "id": "3272064763125621",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "j2team_share #j2team_ai",
-   "content": "#j2team_share #j2team_ai\n\nChào mọi người, mình đang làm Thyca, một app open-source chạy cả một nhóm bot AI ngay trên máy mình.\n\nTrong video: mình dạy bot searcher một quy trình làm bản tin AI, nó tự lưu vào bộ nhớ. Sau đó chỉ cần nhắn một câu trong nhóm, searcher tự đi tìm tin, tóm tắt rồi chuyển cho bot march7th đăng lên Discord. Ngoài ra có avatar 2.5D cho từng bot, chọn model riêng, và xem token, chi phí của từng lượt.\n\nRepo: https://github.com/Flowerf19/thyca-ai\nAi rảnh thì vọc thử và góp ý giúp mình nhé, cảm ơn mọi người 🙏",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3272064763125621/",
-   "published_at": "2026-11-30T04:16:27+00:00",
-   "reactions": 14,
-   "comments_count": 12,
+   "title": "Nghe bảo RSA-2048 bị crack, để tôi tư vấn cho",
+   "content": "Nghe bảo RSA-2048 bị crack, để tôi tư vấn cho\n#j2team_relax",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3276598336005597/",
+   "published_at": "2026-12-03T14:27:50+00:00",
+   "reactions": 422,
+   "comments_count": 15,
    "top_comments": []
   },
   {
-   "id": "3271446379854126",
+   "id": "3276473336018097",
    "group_id": "j2team.community",
    "group_name": "J2TEAM Community",
-   "title": "j2team_share #j2team_ai",
-   "content": "#j2team_share #j2team_ai\n\nAgent Standup: theo dõi các agent Claude Code, Codex như một cuộc gọi video, giờ đã có tiếng Việt\n\nChào mọi người, mình là Arthur, một lập trình viên người Pháp, tác giả của Agent Standup. Cuối tuần này có nhiều bạn Việt Nam ghé repo trên GitHub, nên mình đã dịch ứng dụng sang tiếng Việt và muốn chia sẻ với nhóm.\n\nAgent Standup là ứng dụng miễn phí, mã nguồn mở (giấy phép MIT). Nó biến các phiên Claude Code, Codex, Mistral Vibe và Cowork đang chạy trên máy bạn thành một cuộc gọi video trực tiếp: mỗi agent (và sub-agent) là một nhân vật hoạt hình có giọng riêng, cho bạn biết nó đang làm gì, đang chờ ai, và khi nào cần đến bạn. Không cần ngồi canh từng cửa sổ terminal nữa.\n\nPhiên bản 1.51.0 vừa phát hành:\n\n• Giao diện tiếng Việt\n\n• Cuộc gọi được dịch sang tiếng Việt, với giọng đọc tiếng Việt tự nhiên chạy ngay trên máy (chỉ tải về khi bạn đồng ý)\n\nRiêng tư: ứng dụng chỉ đọc các file phiên mà những công cụ này đã ghi sẵn trên máy bạn. Mặc định không gửi gì ra ngoài; phần dịch dùng chính Claude của bạn.\n\nCài đặt:\n\n• VS Code: tìm \"Agent Standup\" trong Extensions\n\n• Terminal: npx @double_geste/agent-standup\n\n• Có ứng dụng cho macOS và plugin cho Claude Code\n\nMã nguồn: https://github.com/Atoll92/agent-standup\n\nTrang web (tiếng Việt): https://agent-standup.com/vi/\n\nBài viết và bản dịch được soạn với sự hỗ trợ của Claude, nên có thể còn chỗ chưa tự nhiên. Thấy câu nào sai cứ góp ý, mình sửa ngay. Cảm ơn mọi người!",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3271446379854126/",
-   "published_at": "2026-11-29T15:44:19+00:00",
-   "reactions": 53,
-   "comments_count": 2,
-   "top_comments": [
-    {
-     "author": "Facebook user",
-     "text": "Note",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "note",
-     "votes": 0
-    }
-   ]
-  },
-  {
-   "id": "3271954533136644",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "🚨 **CẢNH BÁO BẢO MẬT LARAVEL (CVE-2026-114509 - Mức độ: Nghiêm trọng 9.2/10)",
-   "content": "🚨 **CẢNH BÁO BẢO MẬT LARAVEL (CVE-2026-114509 - Mức độ: Nghiêm trọng 9.2/10)**\n\nAnh em dev Laravel đang dùng xác thực API mặc định (`TokenGuard`) kết hợp với MySQL/MariaDB lưu ý cập nhật gấp!\n* **Vấn đề:** Lỗ hổng vượt qua xác thực (Authentication Bypass) do cơ chế ép kiểu (type-coercion) của MySQL/MariaDB khi xử lý token không phải chuỗi (`string`). Kẻ tấn công có thể chiếm quyền tài khoản người dùng mà không cần token hợp lệ (đã có mã khai thác PoC công khai).\n* **Phiên bản ảnh hưởng:** `laravel/framework`bản cũ trước **12.68.0** và **13.29.0** (và các bản `11.x` cũ trước `11.56.1`).\n* **Cách khắc phục:**\n1. Chạy `composer update laravel/framework` để nâng lên bản **12.68.0+** hoặc **13.29.0+**.\n2. Khởi động lại (restart) các queue worker / Octane sau khi update.\n3. Nếu chưa kịp nâng cấp: Bổ sung middleware kiểm tra chặt chẽ dữ liệu đầu vào của token phải là `string`trước khi xác thực.\n\n#j2team_share",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3271954533136644/",
-   "published_at": "2026-11-30T01:59:34+00:00",
-   "reactions": 392,
-   "comments_count": 29,
-   "top_comments": [
-    {
-     "author": "Facebook user",
-     "text": "nổ liên tục",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Mấy project trc làm toàn 7 8, upgrade gì nổi trời :))))",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Login truyền thống thì chắc ksao nhỉ",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Source đang dùng có khi phải cập nhật code🤭",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "cuối năn tranh nhau nổ lỗi :))",
-     "votes": 0
-    }
-   ]
-  },
-  {
-   "id": "3271907719807992",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "📣 ĐIỂM TIN BUỔI SÁNG THỨ HAI (30/11/2026)",
-   "content": "📣 ĐIỂM TIN BUỔI SÁNG THỨ HAI (30/11/2026)\n\nChào buổi sáng cả nhà J2TEAM Community! Chúc mọi người một ngày mới làm việc và học tập tràn đầy năng lượng. Dưới đây là những tin tức công nghệ và an ninh mạng nổi bật nhất trên thế giới sáng nay để mọi người cùng cập nhật nhé!\n\n#j2team_news #mtdes23 #diemtinsang #news",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3271907719807992/",
-   "published_at": "2026-11-30T00:58:08+00:00",
-   "reactions": 110,
-   "comments_count": 2,
+   "title": "Xem phim cứ thấy quân đội thua zombie nên em bị cay!",
+   "content": "**Xem phim cứ thấy quân đội thua zombie nên em bị cay!**\n\nĐợt đấy xem phim zombie xong cứ thấy quân đội rõ ràng là vũ trang tận răng mà thua bầy zombie đần độn ngớ ngẩn, nên là em ra game này để dùng khí tài quân sự bắn tan xác tụi zombie.\n\nGame có rất nhiều súng ống đạn dược khí tài, người chơi có thể gọi pháo binh và không quân yểm trợ cũng như thuê lính giữ vị trí ạ. Mấy con zombie thế thôi nhưng em làm tụi nó khó xơi phết vì con thì chạy nhanh, con thì tank, con thì bắn xa và có cả boss nữa nha.\n\nGame đã có bản demo trên steam và itch.io, bản web trên y8 và sẽ phát hành steam vào ngày 16/2/2027 này. Mọi người chơi và cho mình xin feedback nha!\n#j2tcomunity_share",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3276473336018097/",
+   "published_at": "2026-12-03T12:37:31+00:00",
+   "reactions": 147,
+   "comments_count": 9,
    "top_comments": []
   },
   {
-   "id": "2712793529178037",
-   "group_id": "machinelearningcoban",
-   "group_name": "Forum Machine Learning cơ bản",
-   "title": "",
-   "content": "",
-   "url": "https://facebook.com/groups/machinelearningcoban/permalink/2712793529178037/",
-   "published_at": "2026-11-29T14:43:16+00:00",
-   "reactions": 3,
+   "id": "3276296659369098",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "8 ông lớn công nghệ về AI đồng loạt phát cảnh báo khẩn về bảo mật Internet",
+   "content": "# 8 ông lớn công nghệ về AI đồng loạt phát cảnh báo khẩn về bảo mật Internet\n\nNgày 2/12/2026, một sự kiện hiếm thấy trong làng công nghệ đã diễn ra khi 8 đối thủ hàng đầu gồm **Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI và Oracle** cùng ký tên vào một tuyên bố chung. Nhóm này khẳng định ủng hộ mạnh mẽ hướng dẫn mới từ chính phủ Mỹ, kêu gọi các tổ chức nhanh chóng chuyển đổi sang chuẩn **mật mã hậu lượng tử (PQC)** của Viện Tiêu chuẩn và Công nghệ Quốc gia Mỹ (NIST) càng sớm càng tốt.\n\nHiểu một cách đơn giản, đây là lời thúc giục toàn bộ thế giới Internet nâng cấp lên thế hệ \"ổ khóa dữ liệu\" mới an toàn hơn, thay cho các phương pháp bảo vệ truyền thống đã dùng nhiều năm nay.\n\n## Chuyện gì đang thực sự xảy ra đằng sau thông báo này?\n\nĐộng thái đồng lòng hiếm có này không phải ngẫu nhiên, mà xuất phát từ những diễn biến đáng chú ý vừa được các cơ quan chức năng và truyền thông quốc tế tiết lộ:\n* **Khuyến cáo khẩn từ Cơ quan An ninh Quốc gia Mỹ (NSA): **Ngay trước tuyên bố của 8 hãng công nghệ, NSA đã ra thông báo yêu cầu các đơn vị quản lý hệ thống an ninh quốc gia lập tức đẩy nhanh tốc độ chuyển đổi sang chuẩn bảo mật mới.\n* **Yếu tố bất ngờ đến từ AI:** Trước đây, giới chuyên gia thường cho rằng phải chờ đến khi máy tính lượng tử đủ mạnh trong tương lai thì các lớp mã hóa hiện tại mới bị đe dọa. Tuy nhiên, theo The Hacker News, NSA cho biết các công ty AI tiên phong vừa âm thầm chia sẻ những phát hiện mới có thể ảnh hưởng đến độ an toàn của một số hệ thống mã hóa đang được sử dụng hiện nay.\n* **Tín hiệu từ người trong cuộc: **Chia sẻ trên mạng xã hội X và được tờ The Guardian dẫn lại, CEO của Cloudflare là ông Matthew Prince xác nhận họ đã được thông báo về một vấn đề thực sự lớn nhưng chưa thể tiết lộ toàn bộ chi tiết. Ông nhấn mạnh việc chuyển đổi sang chuẩn bảo mật mới - mà ông nhận định có lẽ nên gọi là chuẩn \"hậu AI\" thì chính xác hơn - đang rất cấp bách.\n## Liệu dữ liệu trên Internet có gặp nguy hiểm ngay lập tức?\n\nViệc thay mới \"ổ khóa\" cho toàn bộ hạ tầng Internet không thể hoàn thành trong ngày một ngày hai. Trước đó vào cuối tháng 10/2026, NIST cũng đã hoàn thiện bộ hướng dẫn chi tiết để hỗ trợ các cơ quan và doanh nghiệp xây dựng lộ trình chuyển đổi.\n* **Với doanh nghiệp và tổ chức:** Đây là thời điểm nên bắt đầu rà soát lại các hệ thống đang dùng và kiểm tra mức độ sẵn sàng nâng cấp từ các nhà cung cấp dịch vụ công nghệ của mình, thay vì chờ đến khi rủi ro xảy ra mới xử lý.\n* **Với người dùng phổ thông:** Phần lớn công việc nâng cấp sẽ do chính 8 ông lớn kể trên (từ nhà sản xuất thiết bị, trình duyệt cho đến hạ tầng đám mây và AI) âm thầm triển khai ở phía sau để bảo vệ kết nối hàng ngày. Điều thiết thực nhất chúng ta có thể làm là duy trì thói quen cập nhật hệ điều hành, trình duyệt và ứng dụng lên phiên bản mới nhất.\n\n---\n\nNguồn:\n\n1. [https://www.anthropic.com/news/joint-statement-post-quantum-cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)\n\n2. [[[[https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)\n\n3. [[[[https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)\n\n4. [[[[https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)\n\n5. [[[[https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption](https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption)](https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption)](https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption)](https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption)\n\n6. [[[[https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography](https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography)](https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography)](https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-tra",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3276296659369098/",
+   "published_at": "2026-12-03T09:39:04+00:00",
+   "reactions": 329,
+   "comments_count": 13,
+   "top_comments": [
+    {
+     "author": "Facebook user",
+     "text": "AGI đang tới gần hehe. Mốt up lên skynet trong tầm tay 😆",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "ai giải thích lại được kh, dài dòng mà đọc kh hiểu gì cả. Vấn đề là gì, nó xuất phát từ đâu, tại sao phải nâng cấp và nâng cấp bằng cái gì?",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Là do rsa bị crack hả",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Lộ trước giờ chứ có phải mới đâu mà giật gân dữ z :(",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Sự cố Y2K có lặp lại ko 😢?",
+     "votes": 0
+    }
+   ]
+  },
+  {
+   "id": "3276256149373149",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "CAPTION NÀY ĐƯỢC VIẾT MÀ KHÔNG CẦN ĐẾN TELEX HAY VNI",
+   "content": "# **CAPTION NÀY ĐƯỢC VIẾT MÀ KHÔNG CẦN ĐẾN TELEX HAY VNI **\n\nHello anh em J2TEAM, bình thường để gõ tiếng Việt, chúng ta phải dùng Telex, VNI hoặc một cách gõ dấu nào đó. Nhưng với caption này, mình không cần làm vậy.\n\nĐây chính là lúc mình muốn giới thiệu **VIMEK – bộ gõ tiếng Việt tích hợp AI**.\n\nLấy cảm hứng từ cách gõ tiếng Trung và tiếng Nhật, thay vì phải nhớ những tổ hợp phím để thêm dấu, bạn chỉ cần gõ các âm tiết. Bàn phím sẽ tự động gợi ý những từ tiếng Việt phù hợp để bạn lựa chọn.\n\nVà đó cũng là ý tưởng đằng sau VIMEK.\n\nVậy cách gõ này có thực sự hữu ích trong thực tế không?\n* **Tăng tốc độ nhập liệu:** Không cần gõ dấu, không cần thêm dấu cách sau mỗi từ, giúp giảm đáng kể số thao tác khi gõ.\n* **Dễ tiếp cận hơn:** Giúp trẻ em, người lớn tuổi hay cả người nước ngoài dễ dàng làm quen với việc gõ tiếng Việt mà không phải đau đầu ghi nhớ quy tắc Telex, VNI hay loay hoay vì sai chính tả.\n\nTất nhiên, VIMEK không bắt bạn phải từ bỏ cách gõ quen thuộc. Đây vẫn là một bộ gõ tiếng Việt hoàn chỉnh, hỗ trợ cả Telex và VNI như bình thường.\n\nHiện tại, VIMEK vẫn đang trong giai đoạn thử nghiệm và mới chỉ hỗ trợ Windows. Mình rất mong nhận được góp ý, phản hồi từ mọi người để có thể tiếp tục cải thiện dự án.\n\nNếu thấy ý tưởng này thú vị, đừng ngại cho mình một ⭐ trên GitHub nhé!\n\n**VIMEK là dự án mã nguồn mở.**\n\n🔗 Trang tải và giới thiệu: [[https://dinhgia2106.github.io/VIMEK](https://dinhgia2106.github.io/VIMEK)](https://dinhgia2106.github.io/VIMEK/)\n\n💻 GitHub Repository: [https://github.com/dinhgia2106/VIMEK](https://github.com/dinhgia2106/VIMEK)\n\n#J2team_share",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3276256149373149/",
+   "published_at": "2026-12-03T08:53:28+00:00",
+   "reactions": 463,
+   "comments_count": 176,
+   "top_comments": [
+    {
+     "author": "Facebook user",
+     "text": "Gõ password 🤡 tuyệt vời luôn",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Mấy cái này tiện thì tiện nhưng lại bắt người dùng phụ thuộc vào nó, chỉ nên dùng AI kiểu ng dùng gõ nhầm hay sai chính tả thì sửa lại thôi",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Có sưae đc gõ nhâmd ohimsnkieeur nayd khô g",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Giữ gìn sự trong sáng của tiếng việt cái này đang đi ngược lại điều đó vì khuyến khích gõ không dấu",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Kiếm mấy file data của Laban Key train là ngon nhất",
+     "votes": 0
+    }
+   ]
+  },
+  {
+   "id": "3275916456073785",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "Telegram đứng trước kỷ nguyên mới?",
+   "content": "Telegram đứng trước kỷ nguyên mới?\n\nTối qua, anh zai Durov đã công bố loạt cập nhật mới, hướng Telegram trở thành SuperApp cạnh tranh với các Big Tech khác::\n\n1️⃣Tab News Feed: Như 1 MXH, gom bài từ các kênh đã theo dõi và gợi ý bài từ kênh mới trong mục \"For you\". Người dùng Premium được dùng trước.\n\n2️⃣AI Dictator trên Mac: Nhận lệnh bằng giọng nói để tóm tắt đoạn chat, soạn tin nhắn và thao tác với mini app.\n\n3️⃣Chạy bot và mini app free: Dev có thể đưa bot và mini app lên máy chủ Telegram qua BotFather, đỡ phải tự thuê máy chủ.\n\n4️⃣Telegram chạy nhanh hơn: Mở nhóm chat nhanh gấp 8 lần, cập nhật chat gấp 5 lần, tải video gấp 4 lần.\n\n5️⃣Staking $GRAM: Gram Wallet đã mở staking trong Telegram, với lợi suất dự kiến 16%/năm. Thưởng được cộng mỗi 18 giờ và có thể rút tùy ý.\n\n6️⃣Telemarket: Thị trường dự đoán do cộng đồng xây trên TON, dùng $GRAM để giao dịch theo kết quả sự kiện.\n\nDù đón tin tốt, $GRAM vẫn chẳng có chút tín hiệu tích cực nào vì bản chất $GRAM được định giá khá cao so với các đối thủ và áp lực mở khóa, lạm phát từ tokenomics.\nVà đặc biệt là 2 tin được hóng chờ nhất là Buyback Gram bằng doanh thu Telegram với lock vĩnh viễn nguồn cung mà không thấy a Durov nói gì..\n#j2team_news",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3275916456073785/",
+   "published_at": "2026-12-03T02:24:49+00:00",
+   "reactions": 2773,
+   "comments_count": 176,
+   "top_comments": [
+    {
+     "author": "Facebook user",
+     "text": "@[100030056619473:2048:Khôi Đăng Trần] siêu ứng dụng",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Ông anh mà gắn cục hồ quang ở ngực nữa là absolute cinema luôn",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Ông anh mặc áo ba lỗ lên thuyết trình quỷ thật :))))",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Không có dich tv như fb nhỉ",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Ton/Gram đòi so Eth và Sol khi 2 ô lớn này đã có nhiều sản phẩm thực",
+     "votes": 0
+    }
+   ]
+  },
+  {
+   "id": "3275915516073879",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "Tổng kết 2026:",
+   "content": "**Tổng kết 2026:**\nAnh em khoe Spotify Wrapped, Youtube Recap, Apple Music Replay của anh em tại đây** **👇\n\n#j2team_discussion",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3275915516073879/",
+   "published_at": "2026-12-03T02:23:45+00:00",
+   "reactions": 124,
+   "comments_count": 77,
+   "top_comments": []
+  },
+  {
+   "id": "3276096046055826",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "Chrome cập nhật giao diện mới cho phần menu 👀",
+   "content": "# Chrome cập nhật giao diện mới cho phần menu 👀\n\nCó thể thấy các nút tạo tab, cửa sổ và chế độ ẩn danh nổi bật và dễ nhấn hơn vì không còn là một dòng menu như trước, nhưng mà chắc mọi người cũng quen mấy phím tắt rồi.\n\nCòn ở dưới thì được chia thành 2 nhóm với màu nền khác nhau nên rất dễ nhìn: **Your Chrome** và **Tools and actions**.\n\n#j2team_news",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3276096046055826/",
+   "published_at": "2026-12-03T05:53:51+00:00",
+   "reactions": 127,
+   "comments_count": 6,
+   "top_comments": []
+  },
+  {
+   "id": "3275855926079838",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "📣 ĐIỂM TIN BUỔI SÁNG THỨ NĂM (03/12/2026)",
+   "content": "📣 ĐIỂM TIN BUỔI SÁNG THỨ NĂM (03/12/2026)\n\nChào buổi sáng cả nhà J2TEAM Community! Chúc mọi người một ngày mới làm việc và học tập tràn đầy năng lượng. Dưới đây là những tin tức công nghệ và an ninh mạng nổi bật nhất trên thế giới sáng nay để mọi người cùng cập nhật nhé!\n\n#j2team_news #mtdes23 #diemtinsang #news",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3275855926079838/",
+   "published_at": "2026-12-03T01:14:29+00:00",
+   "reactions": 139,
    "comments_count": 0,
    "top_comments": []
   },
   {
-   "id": "2713463555777701",
-   "group_id": "machinelearningcoban",
-   "group_name": "Forum Machine Learning cơ bản",
-   "title": "các bác ơi, em có tấm hình ghép nối như thế này bằng phương pháp xoay nhưng cảm giác không được liền mạch cho lắm, màu sắc cũng kh",
-   "content": "các bác ơi, em có tấm hình ghép nối như thế này bằng phương pháp xoay nhưng cảm giác không được liền mạch cho lắm, màu sắc cũng không đồng đều nhau. Có cách làm tốt hơn không ạ?",
-   "url": "https://facebook.com/groups/machinelearningcoban/permalink/2713463555777701/",
-   "published_at": "2026-11-30T04:38:06+00:00",
-   "reactions": 2,
-   "comments_count": 0,
+   "id": "3275829572749140",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "Có lẽ cảm thấy phiên bản Rust chưa đủ đô, hôm nay team Laravel đã tiếp tục phát hành Laravel dành cho Go 😱. Sẽ không bất ngờ nếu t",
+   "content": "Có lẽ cảm thấy phiên bản Rust chưa đủ đô, hôm nay team Laravel đã tiếp tục phát hành Laravel dành cho Go 😱. Sẽ không bất ngờ nếu tương lai gần chúng ta có Laravel Java, Laravel NodeJS, Laravel Python....\n\nNếu bạn là fan của Laravel mà công ty không muốn dùng PHP, biết đâu đây là lúc để viết một bản đề xuất lên sếp thử nghiệm framework mới 😁\n\n#j2team_share",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3275829572749140/",
+   "published_at": "2026-12-03T00:42:19+00:00",
+   "reactions": 145,
+   "comments_count": 15,
    "top_comments": []
   },
   {
-   "id": "1521376796565496",
+   "id": "2717272598730130",
+   "group_id": "machinelearningcoban",
+   "group_name": "Forum Machine Learning cơ bản",
+   "title": "Hôm nay mình công bố Eliana-ASR-1.0-vi (353 triệu tham số), model mở nhận dạng giọng nói tiếng Việt đầu tiên trong họ Eliana.",
+   "content": "Hôm nay mình công bố Eliana-ASR-1.0-vi (353 triệu tham số), model mở nhận dạng giọng nói tiếng Việt đầu tiên trong họ Eliana.\n\nCùng một bộ trọng số chạy được cả nhận dạng offline lẫn streaming (đoạn 0,48 giây). Model chạy trực tiếp trên CPU laptop, không cần GPU, audio không rời khỏi máy: streaming nhanh khoảng 3 lần thời gian thực, file 60 giây mất khoảng 2–3 giây.\n\nMình cũng mở bộ đánh giá **vi-asr-bench **(14 tập test) chạy lại các model trên cùng audio. Trên 8 tập test công khai nhóm A (Bud500, Common Voice 17, FLEURS, GigaSpeech 2, LSVSC, PhoAudiobook, ViMD, VIVOS), Eliana có lỗi thấp nhất trong hạng model mở streaming dưới 400 triệu tham số:\n\n- Offline: WER 4,70% (thấp hơn model đứng sau gần nhất 0,81 điểm: 4,70 so với 5,51)\n\n- Streaming: WER 5,43% (thấp hơn 0,54 điểm: 5,43 so với 5,97)\n\nCài đặt: pip install eliana-asr\n\nSắp tới mình sẽ cải thiện phần chuyên ngành, làm phiên thêm bản nhẹ hơn chạy trên edge. \n\nLink tải, trang giới thiệu và bộ đánh giá mình để ở comment. Mong mọi người dùng thử và góp ý thêm.",
+   "url": "https://facebook.com/groups/machinelearningcoban/permalink/2717272598730130/",
+   "published_at": "2026-12-03T11:52:08+00:00",
+   "reactions": 206,
+   "comments_count": 33,
+   "top_comments": [
+    {
+     "author": "Facebook user",
+     "text": "Đẳng cấp quá em zai",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "cũng được đấy bro 😆🫶",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Có nhận được vừa tiếng việt nhưng thỉnh thoảng có từ tiếng anh ko bạn?",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "con này ăn được whisper ko bạn",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Model đỉnh đó em zai. Anh vừa test thử.",
+     "votes": 0
+    }
+   ]
+  },
+  {
+   "id": "1524861549550354",
    "group_id": "vgu.tech.alumni",
    "group_name": "VGU Tech Alumni",
-   "title": "98% số code Simon Willison viết trong 6 tháng qua là do agent viết. Vậy mà ông nói chưa bao giờ thấy công việc vất vả như bây giờ.",
-   "content": "98% số code Simon Willison viết trong 6 tháng qua là do agent viết. Vậy mà ông nói chưa bao giờ thấy công việc vất vả như bây giờ. 🤯\n\nSimon có 27 năm trong nghề, là người đồng sáng lập Django và tác giả Datasette. Cuối tuần qua, trên podcast của Lenny Rachitsky, ông kể lại một năm làm việc cùng coding agent (agent tự viết, chạy và sửa code). Có vài ý Admin thấy rất đáng để anh chị đọc chậm.\n\n📌 NHỮNG GÌ SIMON KỂ\n\n🔹 Với một số việc, ông tự tin nói tốc độ tăng khoảng 50 lần. Lý do: lập trình vốn là vòng lặp viết, chạy thử, sửa, và agent chạy vòng lặp cực giỏi.\n\n🔹 Nhưng việc không dễ hơn, chỉ nhanh hơn. Ông mượn câu của tay đua xe đạp Greg LeMond: \"Không bao giờ dễ hơn đâu, bạn chỉ nhanh hơn thôi.\"\n\n🔹 Những phần việc nhẹ nhàng như ngồi cả buổi chiều dọn test, refactor (sắp xếp lại code) đã biến mất, vì agent làm trong 30 giây. Phần còn lại cho người là các quyết định \"chịu lực\": sai một cái là cả hệ thống lệch theo.\n\n🔹 Công việc giờ giống làm quản lý: giao việc, hỏi lại, kiểm tra. Ông để ý những người bạn đang làm tốt nhất với agent thường từng có kinh nghiệm quản lý.\n\n🔹 Ông gọi cảm giác hụt hẫng khi kỹ năng bản thân tự hào bị agent làm thay là \"Deep Blue\". Ông cũng thừa nhận dạo này ngủ không ngon vì có quá nhiều \"đĩa đang quay\" cùng lúc.\n\n💡 ADMIN NGHĨ GÌ\n\nĐây là phần ít được nói khi bàn về năng suất AI. Agent không xóa việc khó, nó dồn việc khó về phía người.\n\nTrước đây một ngày có vài tiếng suy nghĩ căng và nhiều tiếng làm việc \"thở được\". Giờ có thể cả ngày chỉ toàn ra quyết định. Nên câu hỏi không chỉ là \"team nhanh hơn bao nhiêu\", mà còn là \"cuối ngày người trong team còn đủ sức quyết định tốt không\".\n\n✅ VÀI CÁCH ÁP DỤNG\n\n1️⃣ Giới hạn số agent chạy song song. Bắt đầu với 2 đến 3 luồng, chỉ tăng khi vẫn review kịp.\n2️⃣ Ghi lại quyết định lớn trong 3 dòng: chọn gì, vì sao, bỏ gì. Đồng đội và agent đều đọc lại được.\n3️⃣ Gom quyết định khó vào lúc đầu óc tỉnh nhất, để việc chạy dài cho agent vào lúc khác.\n4️⃣ Học kỹ năng quản lý: giao việc rõ, có tiêu chí \"xong\", hỏi lại khi kết quả lạ.\n5️⃣ Chừa thời gian nghỉ thật. Lúc chờ agent chạy không nhất thiết phải mở thêm việc mới.\n\n👥 THEO VAI TRÒ\n\n🔹 EM/Tech Lead: theo dõi cả mức quá tải của team, không chỉ số PR.\n🔹 PM/BA: yêu cầu càng rõ, dev càng đỡ phải đoán và quyết định thay.\n🔹 Sinh viên/Junior: Simon nghĩ có thể chính junior đang gặp khó nhất lúc này. Hãy luyện khả năng phán đoán (vì sao chọn cách này), không chỉ luyện tốc độ.\n\n❓ Từ khi dùng AI để code, anh chị thấy công việc NHẸ hơn hay MỆT hơn? Trả lời 1 chữ thôi.\n\nNguồn ở bình luận đầu tiên 👇\n\n#AIEngineering #CodingAgent #SoftwareEngineering #DeveloperLife #AIEngineeringVietnam",
-   "url": "https://facebook.com/groups/vgu.tech.alumni/permalink/1521376796565496/",
-   "published_at": "2026-11-30T05:30:29+00:00",
+   "title": "CI/CD với Github Actions và Docker Compose",
+   "content": "CI/CD với Github Actions và Docker Compose",
+   "url": "https://facebook.com/groups/vgu.tech.alumni/permalink/1524861549550354/",
+   "published_at": "2026-12-03T14:06:26+00:00",
    "reactions": 0,
    "comments_count": 0,
    "top_comments": []
