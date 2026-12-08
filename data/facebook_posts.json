@@ -1,279 +1,179 @@
 {
- "generated_at": "2026-12-03T22:53:53.014423+00:00",
+ "generated_at": "2026-12-07T22:53:50.760160+00:00",
  "items": [
   {
-   "id": "3276660435999387",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "CHIA SẺ DANH MỤC HÀNH CHÍNH THÔN, TỔ DÂN PHỐ CỦA 34 TỈNH, THÀNH PHỐ NĂM 2026",
-   "content": "**CHIA SẺ DANH MỤC HÀNH CHÍNH THÔN, TỔ DÂN PHỐ CỦA 34 TỈNH, THÀNH PHỐ NĂM 2026**\n\nSau quá trình sắp xếp đơn vị hành chính và tổ chức lại thôn, tổ dân phố năm 2026, nhiều địa phương đã thực hiện sáp nhập, đổi tên và thành lập mới các đơn vị dân cư trực thuộc xã, phường, đặc khu.\n\nNhằm hỗ trợ mọi người tra cứu, cập nhật địa chỉ và chuẩn hóa dữ liệu, mình xin chia sẻ bộ **Danh mục thôn, tổ dân phố của 34 tỉnh, thành phố trên cả nước**.\n\n**Nội dung dữ liệu:**\n* Danh mục 34 tỉnh, thành phố.\n* Danh mục xã, phường, đặc khu.\n* Danh sách thôn, ấp, bản, buôn, làng, xóm, khóm, khu phố, tổ dân phố...\n* Cập nhật các trường hợp sáp nhập, đổi tên, thành lập mới sau đợt sắp xếp 01/07/2026.\n* Tổng hợp, đối chiếu với các nghị quyết, quyết định, thông báo và phụ lục của địa phương.\n\n**Mục đích sử dụng:**\n* Tra cứu địa chỉ hành chính mới.\n* Chuẩn hóa dữ liệu địa chỉ khách hàng.\n* Cập nhật cơ sở dữ liệu cho website, ứng dụng và phần mềm quản lý.\n* Phục vụ nghiên cứu, thống kê và xây dựng hệ thống thông tin địa lý (GIS).\n\n🔗 **Link dữ liệu:**\n[https://docs.google.com/spreadsheets/d/185BxmSbkVS6Gr0Z6lNc_VhmM0XlsWqDpFjEWLUsfk04/edit](https://docs.google.com/spreadsheets/d/185BxmSbkVS6Gr0Z6lNc_VhmM0XlsWqDpFjEWLUsfk04/edit)\n\n⚠️ **Lưu ý:** Đây là bộ dữ liệu được tổng hợp từ nhiều nguồn, không phải danh mục chính thức do cơ quan nhà nước ban hành. Dữ liệu vẫn đang được rà soát, bổ sung và cập nhật liên tục nên khó tránh khỏi thiếu sót.\n\nRất mong nhận được sự đóng góp của mọi người. Nếu phát hiện địa phương nào còn thiếu, sai tên hoặc chưa cập nhật sau sắp xếp, vui lòng phản hồi và cung cấp nguồn tài liệu đối chiếu để mình hoàn thiện bộ dữ liệu.\n\nHy vọng bộ dữ liệu sẽ giúp mọi người tiết kiệm thời gian tra cứu, tổng hợp và cập nhật thông tin hành chính trên toàn quốc.\n\n#DanhMucHanhChinh #ThonToDanPho #34TinhThanh #SapNhap2026 #DuLieuHanhChinh #OpenData #GIS\n#j2team_share",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3276660435999387/",
-   "published_at": "2026-12-03T15:30:13+00:00",
-   "reactions": 94,
-   "comments_count": 10,
+   "id": "2618844245207546",
+   "group_id": "vnjug",
+   "group_name": "Vietnam Java User Group",
+   "title": "Hi mọi người, mình có một vài thắc mắc liên quan tới cách một model vận hành cũng như các cái tools của tụi nó:",
+   "content": "Hi mọi người, mình có một vài thắc mắc liên quan tới cách một model vận hành cũng như các cái tools của tụi nó:\n* Khi mình ra lệnh để nó search nhiều website, sources, data,.. khác nhau kèm theo câu \"không confirmation bias, không suy luận từ tiêu đề, chỉ đọc từ nguồn mà thực sự truy cập được\" thì có đảm bảo là outcomes có thể tin cậy 99% và thông tin không bị sai lệch không ? \n* Liên quan tới toán học, hàm số: những bài toán hồi quy, tính xác suất, thống kê từ nhiều dữ liệu khác nhau thì làm sao để cho nó đạt kết quả chính xác, giá trị cao nhất và trung thực nhất (mặc dù bản thân không giỏi toán cao cấp) ? \n* Với lại websites, sources hay data thì được viết bằng nhiều ngôn ngữ, framework khác nhau và được published trên Search Engine thì plugins hay tools hợp lý có thực sự khiến cho AI agent đạt được hiệu suất cao khi web search và suy luận không ? Nếu không thì mình có cách nào để tăng hiệu quả không ? \n\nEm xin cám ơn mọi người",
+   "url": "https://facebook.com/groups/vnjug/permalink/2618844245207546/",
+   "published_at": "2026-12-07T12:36:06+00:00",
+   "reactions": 2,
+   "comments_count": 3,
    "top_comments": [
     {
      "author": "Facebook user",
-     "text": "Dữ liệu này cũ quá thời mới có chính quyền đia phương 2 cấp, mới chính thức các địa phương tiếp tục sáp nhập các thôn, ấp khóm lại rồi, cái này cũng đâu có chính xác đâu.",
+     "text": "1,2. Không bao giờ đảm bảo được outcomes nhất là sử dụng mấy models của chatgpt, cay bọn này làm mất thời gian. Một số APIs hoặc harness với RAG có hỗ trợ grounding thì sẽ đỡ tự bịa hơn (hallucination).\n3. Data càng nhiều, càng loạn thì context càng loãng, tốt nhất là đi theo workflow từng bước với eval và hitl tuỳ bài toán. Nói chung làm 1 vài người dùng hoặc feature không quan trọng thì ok, còn để chính xác tuyệt đối cho các feature ảnh hướng lớn thì khó.",
      "votes": 0
     },
     {
      "author": "Facebook user",
-     "text": "Chuẩn bị có đề xuất tách nhập một vài chỗ nữa r bác, lại phải làm chuyến nữa rùi",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Ui cảm ơn bác, bên em đang cần data này ạ",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Cục thống kê cũng có chia sẽ DATA này mà",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Kể mà có cả dữ liệu trước sáp nhập nữa thì ngon ạ :))",
+     "text": "1. Không",
      "votes": 0
     }
    ]
   },
   {
-   "id": "3276598336005597",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "Nghe bảo RSA-2048 bị crack, để tôi tư vấn cho",
-   "content": "Nghe bảo RSA-2048 bị crack, để tôi tư vấn cho\n#j2team_relax",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3276598336005597/",
-   "published_at": "2026-12-03T14:27:50+00:00",
-   "reactions": 422,
-   "comments_count": 15,
+   "id": "2618741988551105",
+   "group_id": "vnjug",
+   "group_name": "Vietnam Java User Group",
+   "title": "Bảo mật API trong Spring Boot luôn là thử thách lớn với bất kỳ lập trình viên nào. Đã đến lúc nâng cấp hệ thống của bạn lên một tầ",
+   "content": "Bảo mật API trong Spring Boot luôn là thử thách lớn với bất kỳ lập trình viên nào. Đã đến lúc nâng cấp hệ thống của bạn lên một tầm cao mới với kỹ thuật phân quyền chuyên nghiệp.\n\n🔐 Hiểu rõ cách hoạt động của cơ chế phân quyền dựa trên Role và Permission trong hệ thống thực tế.\n🚀 Tích hợp thư viện JWT để xác thực người dùng mượt mà và an toàn tuyệt đối.\n⚡ Ứng dụng mạnh mẽ annotation @PreAuthorize để kiểm soát quyền hạn ngay từ tầng phương thức.\n🛡️ Xây dựng các lớp bảo vệ vững chắc, ngăn chặn triệt để các hành vi truy cập trái phép.\n💡 Tối ưu hóa mã nguồn sạch, dễ bảo trì và mở rộng khi dự án phình to.\n\nBạn thường dùng phương pháp nào để phân quyền trong các dự án Spring Boot của mình?\n\n👉 Xem chi tiết link dưới comment",
+   "url": "https://facebook.com/groups/vnjug/permalink/2618741988551105/",
+   "published_at": "2026-12-07T10:46:34+00:00",
+   "reactions": 8,
+   "comments_count": 1,
    "top_comments": []
   },
   {
-   "id": "3276473336018097",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "Xem phim cứ thấy quân đội thua zombie nên em bị cay!",
-   "content": "**Xem phim cứ thấy quân đội thua zombie nên em bị cay!**\n\nĐợt đấy xem phim zombie xong cứ thấy quân đội rõ ràng là vũ trang tận răng mà thua bầy zombie đần độn ngớ ngẩn, nên là em ra game này để dùng khí tài quân sự bắn tan xác tụi zombie.\n\nGame có rất nhiều súng ống đạn dược khí tài, người chơi có thể gọi pháo binh và không quân yểm trợ cũng như thuê lính giữ vị trí ạ. Mấy con zombie thế thôi nhưng em làm tụi nó khó xơi phết vì con thì chạy nhanh, con thì tank, con thì bắn xa và có cả boss nữa nha.\n\nGame đã có bản demo trên steam và itch.io, bản web trên y8 và sẽ phát hành steam vào ngày 16/2/2027 này. Mọi người chơi và cho mình xin feedback nha!\n#j2tcomunity_share",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3276473336018097/",
-   "published_at": "2026-12-03T12:37:31+00:00",
-   "reactions": 147,
-   "comments_count": 9,
-   "top_comments": []
-  },
-  {
-   "id": "3276296659369098",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "8 ông lớn công nghệ về AI đồng loạt phát cảnh báo khẩn về bảo mật Internet",
-   "content": "# 8 ông lớn công nghệ về AI đồng loạt phát cảnh báo khẩn về bảo mật Internet\n\nNgày 2/12/2026, một sự kiện hiếm thấy trong làng công nghệ đã diễn ra khi 8 đối thủ hàng đầu gồm **Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI và Oracle** cùng ký tên vào một tuyên bố chung. Nhóm này khẳng định ủng hộ mạnh mẽ hướng dẫn mới từ chính phủ Mỹ, kêu gọi các tổ chức nhanh chóng chuyển đổi sang chuẩn **mật mã hậu lượng tử (PQC)** của Viện Tiêu chuẩn và Công nghệ Quốc gia Mỹ (NIST) càng sớm càng tốt.\n\nHiểu một cách đơn giản, đây là lời thúc giục toàn bộ thế giới Internet nâng cấp lên thế hệ \"ổ khóa dữ liệu\" mới an toàn hơn, thay cho các phương pháp bảo vệ truyền thống đã dùng nhiều năm nay.\n\n## Chuyện gì đang thực sự xảy ra đằng sau thông báo này?\n\nĐộng thái đồng lòng hiếm có này không phải ngẫu nhiên, mà xuất phát từ những diễn biến đáng chú ý vừa được các cơ quan chức năng và truyền thông quốc tế tiết lộ:\n* **Khuyến cáo khẩn từ Cơ quan An ninh Quốc gia Mỹ (NSA): **Ngay trước tuyên bố của 8 hãng công nghệ, NSA đã ra thông báo yêu cầu các đơn vị quản lý hệ thống an ninh quốc gia lập tức đẩy nhanh tốc độ chuyển đổi sang chuẩn bảo mật mới.\n* **Yếu tố bất ngờ đến từ AI:** Trước đây, giới chuyên gia thường cho rằng phải chờ đến khi máy tính lượng tử đủ mạnh trong tương lai thì các lớp mã hóa hiện tại mới bị đe dọa. Tuy nhiên, theo The Hacker News, NSA cho biết các công ty AI tiên phong vừa âm thầm chia sẻ những phát hiện mới có thể ảnh hưởng đến độ an toàn của một số hệ thống mã hóa đang được sử dụng hiện nay.\n* **Tín hiệu từ người trong cuộc: **Chia sẻ trên mạng xã hội X và được tờ The Guardian dẫn lại, CEO của Cloudflare là ông Matthew Prince xác nhận họ đã được thông báo về một vấn đề thực sự lớn nhưng chưa thể tiết lộ toàn bộ chi tiết. Ông nhấn mạnh việc chuyển đổi sang chuẩn bảo mật mới - mà ông nhận định có lẽ nên gọi là chuẩn \"hậu AI\" thì chính xác hơn - đang rất cấp bách.\n## Liệu dữ liệu trên Internet có gặp nguy hiểm ngay lập tức?\n\nViệc thay mới \"ổ khóa\" cho toàn bộ hạ tầng Internet không thể hoàn thành trong ngày một ngày hai. Trước đó vào cuối tháng 10/2026, NIST cũng đã hoàn thiện bộ hướng dẫn chi tiết để hỗ trợ các cơ quan và doanh nghiệp xây dựng lộ trình chuyển đổi.\n* **Với doanh nghiệp và tổ chức:** Đây là thời điểm nên bắt đầu rà soát lại các hệ thống đang dùng và kiểm tra mức độ sẵn sàng nâng cấp từ các nhà cung cấp dịch vụ công nghệ của mình, thay vì chờ đến khi rủi ro xảy ra mới xử lý.\n* **Với người dùng phổ thông:** Phần lớn công việc nâng cấp sẽ do chính 8 ông lớn kể trên (từ nhà sản xuất thiết bị, trình duyệt cho đến hạ tầng đám mây và AI) âm thầm triển khai ở phía sau để bảo vệ kết nối hàng ngày. Điều thiết thực nhất chúng ta có thể làm là duy trì thói quen cập nhật hệ điều hành, trình duyệt và ứng dụng lên phiên bản mới nhất.\n\n---\n\nNguồn:\n\n1. [https://www.anthropic.com/news/joint-statement-post-quantum-cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)\n\n2. [[[[https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)\n\n3. [[[[https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)\n\n4. [[[[https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html)\n\n5. [[[[https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption](https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption)](https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption)](https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption)](https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption)\n\n6. [[[[https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography](https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography)](https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography)](https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-tra",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3276296659369098/",
-   "published_at": "2026-12-03T09:39:04+00:00",
-   "reactions": 329,
-   "comments_count": 13,
+   "id": "2617871478638156",
+   "group_id": "vnjug",
+   "group_name": "Vietnam Java User Group",
+   "title": "[Toàn cảnh báo cáo Datadog 2026] Thực tế vận hành hàng trăm nghìn Java service: Đâu là chỗ tối ưu rẻ nhất mà nhiều team đang bỏ qu",
+   "content": "**[Toàn cảnh báo cáo Datadog 2026] Thực tế vận hành hàng trăm nghìn Java service: Đâu là chỗ tối ưu rẻ nhất mà nhiều team đang bỏ quên?**\n\nNhắc tới Java, ngoài kia vẫn còn không ít định kiến cũ: deploy cồng kềnh, khựng ứng dụng kéo dài vì dọn bộ nhớ, hay hệ sinh thái chậm đổi mới. Khảo sát Developer Survey 2025 của Stack Overflow cũng cho thấy mức độ muốn chuyển sang dùng Java của lập trình viên thấp hơn các ngôn ngữ như Python, Go hay Rust.\n\nThế nhưng, số liệu production thực tế lại kể một câu chuyện rất khác.\n\nTháng 12/2026, Datadog vừa công bố báo cáo **State of Java 2026**, tổng hợp dữ liệu từ hàng trăm nghìn Java service đang chạy thật trên môi trường production. Mình đọc hết toàn bộ báo cáo kèm phần phương pháp đo và thấy một bức tranh rất thực tế: Java vẫn là ngôn ngữ chạy nhiều nhất trên hạ tầng Datadog giám sát và đang hiện đại hóa mạnh mẽ trên nền tảng ổn định. Dù vậy, vẫn còn những \"lỗ hổng vận hành\" tối ưu cực rẻ mà phần lớn team lại đang bỏ qua.\n\nDưới đây là toàn bộ 8 phát hiện cốt lõi cùng bối cảnh đo lường từ báo cáo, sắp xếp theo đúng những quyết định mà anh em backend thường phải cân nhắc.\n\n**1. Java 21 đã vượt Java 17 — nâng cấp bản hỗ trợ dài hạn (LTS) giảm tail latency gần 4 lần và vá lỗi tốt hơn hẳn**\n\n**OpenJDK** (dự án mã nguồn mở phát triển nền tảng Java) ra mắt phiên bản mới mỗi 6 tháng, nhưng thực tế doanh nghiệp gần như không nâng cấp theo nhịp đó. Có tới **96%** service production chọn chờ các bản **LTS** (Long-Term Support — các bản được hỗ trợ dài hạn về bảo mật và hiệu năng, gồm Java 8, 11, 17, 21 và 25):\n\n* **Java 21** chính thức dẫn đầu với **40%** thị phần, vượt qua **Java 17 (31%)**.\n* **Java 25** mới ra mắt từ tháng 9/2025 nhưng đã nhanh chóng đạt **9%**.\n* **Java 11 (9%)** và **Java 8 (7%)** cộng lại vẫn còn **16%** dù đã rất cũ (Oracle vẫn cam kết hỗ trợ Java 8 tối thiểu đến năm 2030).\n\nNâng cấp lên bản LTS mới mang lại lợi ích rõ rệt ở hai mặt: tính năng mới và tốc độ phản hồi. Chẳng hạn, **virtual threads** trên Java 21 (luồng siêu nhẹ do **JVM** — Java Virtual Machine, máy ảo thực thi mã Java — quản lý) giúp mô hình một thread cho mỗi request mở rộng tải mà không cần viết lại toàn bộ ứng dụng sang **lập trình reactive** (kiểu xử lý bất đồng bộ theo luồng sự kiện).\n\nXét **p99 latency** (mốc thời gian phản hồi mà 99% request hoàn tất nhanh hơn — thước đo phản ánh **tail latency**, tức độ trễ của nhóm request chậm nhất khi hệ thống gặp tải), mức trung vị giữa các service giảm dần qua từng thế hệ:\n\n* **Java 8:** 230 ms\n* **Java 11:** 145 ms\n* **Java 17:** 83 ms\n* **Java 21:** 64 ms\n\nTức là tail latency cải thiện gần 4 lần giữa Java 8 và Java 21. Có thể anh em sẽ đặt câu hỏi: liệu có phải do các app viết trên Java mới dùng framework nhẹ hơn không?\n\nDatadog đã kiểm chứng bằng cách giữ nguyên một nhóm là các service dùng hệ sinh thái Spring (gồm cả Spring Boot và Spring truyền thống, ở mức lưu lượng tương đương): p99 latency trung vị vẫn giảm mạnh từ **333 ms trên Java 8** xuống còn **61 ms trên Java 21**. Điều này gợi ý rằng riêng những tối ưu bên trong JVM qua các thế hệ đã mang lại mức cải thiện lớn ngay cả trước khi sửa dòng code nào.\n\nMột điểm đáng giật mình nữa là thói quen vá lỗi bảo mật (patch). Chạy bản Java cũ vẫn còn trong vòng đời LTS không tự tạo ra lỗ hổng, nhưng **chậm cập nhật bản vá** thì có. Java phát hành bản vá theo từng quý, và dữ liệu cho thấy bản càng cũ thì càng bị \"bỏ quên\":\n\n* **Java 25:** Khoảng 90% đang ở bản mới nhất hoặc chỉ trễ 1 bản vá (trung vị trễ **0 bản**).\n* **Java 21:** Trung vị trễ **2 bản vá**.\n* **Java 17:** Trung vị trễ **5 bản vá**.\n* **Java 8:** Trung vị trễ **8 bản vá** (có 20% luôn cập nhật mới nhất, nhưng một nhóm còn lớn hơn đang trễ trên 10 bản).\n* **Java 11:** Trung vị trễ tới **10 bản vá**, tương đương khoảng **2,5 năm lỗi thời**.\n\nKhác với việc nâng cấp phiên bản lớn, cập nhật patch hầu như không yêu cầu sửa code. Để service trễ tới 2,5 năm bản vá đồng nghĩa với việc phơi bày hệ thống trước các lỗ hổng bảo mật đã công khai và vi phạm thời hạn khắc phục của đa số tiêu chuẩn tuân thủ (compliance).\n\n**2. Thị phần các bản đóng gói Java (JDK) chia nhỏ, nhưng 98,5% vẫn chạy chung một JVM là HotSpot**\n\nJava là một bộ đặc tả kỹ thuật, không phải một sản phẩm duy nhất. Nhiều nhà cung cấp đóng gói bản **JDK** (Java Development Kit — bộ công cụ phát triển và môi trường chạy Java) riêng, quyết định vòng đời hỗ trợ, giấy phép, nền tảng tương thích và các tính năng đi kèm.\n\nThị phần JDK không tập trung vào một cái tên duy nhất:\n\n* **Nhóm dẫn đầu:** **Eclipse Temurin/Adoptium** chiếm **35%**, bám sát ngay sau là **Amazon Corretto** với **33%**.\n* **Nhóm còn lại:** các bản build **OpenJDK** không gắn tên nhà cung cấp cụ thể chiếm **9%**, **Red Hat** 7%, **Azul Zulu** 6%, **Oracle** 6%, **BellSoft** 2%, **GraalVM** 1% và các bản khác 1%.\n\nTuy nhiên, chọn nhà cung cấp JDK hiếm khi làm thay đổi bộ máy thực thi bên dưới. Có tới **98,5%** Java service chạy trên **HotSpot** — cùng một JVM cốt lõi quản lý bộ nhớ và biên dịch tối ưu các đoạn code chạy thường xuyên.\n\nChỉ **1,5%** dùng JVM khác cho nhu cầu đặc thù. Ví dụ, **OpenJ9** thường đi cùng hệ thống dòng IBM; còn **GraalVM Native Image** biên dịch ứng dụng trước khi chạy (Ahead-of-Time) để bỏ qua bước khởi động JVM — giúp giảm độ trễ khởi động nguội (cold start) trên **serverless**, mô hình chạy ứng dụng không cần quản lý máy chủ.\n\nThú vị hơn, việc chọn nhà cung cấp JDK chịu ảnh hưởng rất lớn từ **tính kế thừa theo hạ tầng mặc định** hơn là sở thích chủ động:\n\n* Về hạ tầng cloud, **AWS** gánh **64%** tổng số Java service, theo sau là **Google Cloud** 13%, **Azure** 7% và các nhà cung cấp khác 16%.\n* Trên **AWS**, **Amazon Corretto** chiếm tới **41%** vì đây là runtime mặc định trên các dịch vụ Java được AWS quản lý sẵn (managed services) và Amazon Linux. Phần còn lại chia cho Temurin 25%, Azul Zulu 12%, Red Hat 7%, Oracle 4% và các bản khác 11%.\n* Ngược lại, Corretto chỉ chiếm **11% trên Azure** và **9% trên Google Cloud** — nơi **Eclipse Temurin** chiếm ưu thế rõ rệt với",
+   "url": "https://facebook.com/groups/vnjug/permalink/2617871478638156/",
+   "published_at": "2026-12-06T16:19:00+00:00",
+   "reactions": 51,
+   "comments_count": 4,
    "top_comments": [
     {
      "author": "Facebook user",
-     "text": "AGI đang tới gần hehe. Mốt up lên skynet trong tầm tay 😆",
+     "text": "Lướt thôi cũng mỏi tay rồi ad 😂",
      "votes": 0
     },
     {
      "author": "Facebook user",
-     "text": "ai giải thích lại được kh, dài dòng mà đọc kh hiểu gì cả. Vấn đề là gì, nó xuất phát từ đâu, tại sao phải nâng cấp và nâng cấp bằng cái gì?",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Là do rsa bị crack hả",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Lộ trước giờ chứ có phải mới đâu mà giật gân dữ z :(",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Sự cố Y2K có lặp lại ko 😢?",
+     "text": "Đọc ko hết nổi anh.",
      "votes": 0
     }
    ]
   },
   {
-   "id": "3276256149373149",
+   "id": "3281513972180700",
    "group_id": "j2team.community",
    "group_name": "J2TEAM Community",
-   "title": "CAPTION NÀY ĐƯỢC VIẾT MÀ KHÔNG CẦN ĐẾN TELEX HAY VNI",
-   "content": "# **CAPTION NÀY ĐƯỢC VIẾT MÀ KHÔNG CẦN ĐẾN TELEX HAY VNI **\n\nHello anh em J2TEAM, bình thường để gõ tiếng Việt, chúng ta phải dùng Telex, VNI hoặc một cách gõ dấu nào đó. Nhưng với caption này, mình không cần làm vậy.\n\nĐây chính là lúc mình muốn giới thiệu **VIMEK – bộ gõ tiếng Việt tích hợp AI**.\n\nLấy cảm hứng từ cách gõ tiếng Trung và tiếng Nhật, thay vì phải nhớ những tổ hợp phím để thêm dấu, bạn chỉ cần gõ các âm tiết. Bàn phím sẽ tự động gợi ý những từ tiếng Việt phù hợp để bạn lựa chọn.\n\nVà đó cũng là ý tưởng đằng sau VIMEK.\n\nVậy cách gõ này có thực sự hữu ích trong thực tế không?\n* **Tăng tốc độ nhập liệu:** Không cần gõ dấu, không cần thêm dấu cách sau mỗi từ, giúp giảm đáng kể số thao tác khi gõ.\n* **Dễ tiếp cận hơn:** Giúp trẻ em, người lớn tuổi hay cả người nước ngoài dễ dàng làm quen với việc gõ tiếng Việt mà không phải đau đầu ghi nhớ quy tắc Telex, VNI hay loay hoay vì sai chính tả.\n\nTất nhiên, VIMEK không bắt bạn phải từ bỏ cách gõ quen thuộc. Đây vẫn là một bộ gõ tiếng Việt hoàn chỉnh, hỗ trợ cả Telex và VNI như bình thường.\n\nHiện tại, VIMEK vẫn đang trong giai đoạn thử nghiệm và mới chỉ hỗ trợ Windows. Mình rất mong nhận được góp ý, phản hồi từ mọi người để có thể tiếp tục cải thiện dự án.\n\nNếu thấy ý tưởng này thú vị, đừng ngại cho mình một ⭐ trên GitHub nhé!\n\n**VIMEK là dự án mã nguồn mở.**\n\n🔗 Trang tải và giới thiệu: [[https://dinhgia2106.github.io/VIMEK](https://dinhgia2106.github.io/VIMEK)](https://dinhgia2106.github.io/VIMEK/)\n\n💻 GitHub Repository: [https://github.com/dinhgia2106/VIMEK](https://github.com/dinhgia2106/VIMEK)\n\n#J2team_share",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3276256149373149/",
-   "published_at": "2026-12-03T08:53:28+00:00",
-   "reactions": 463,
-   "comments_count": 176,
-   "top_comments": [
-    {
-     "author": "Facebook user",
-     "text": "Gõ password 🤡 tuyệt vời luôn",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Mấy cái này tiện thì tiện nhưng lại bắt người dùng phụ thuộc vào nó, chỉ nên dùng AI kiểu ng dùng gõ nhầm hay sai chính tả thì sửa lại thôi",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Có sưae đc gõ nhâmd ohimsnkieeur nayd khô g",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Giữ gìn sự trong sáng của tiếng việt cái này đang đi ngược lại điều đó vì khuyến khích gõ không dấu",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Kiếm mấy file data của Laban Key train là ngon nhất",
-     "votes": 0
-    }
-   ]
-  },
-  {
-   "id": "3275916456073785",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "Telegram đứng trước kỷ nguyên mới?",
-   "content": "Telegram đứng trước kỷ nguyên mới?\n\nTối qua, anh zai Durov đã công bố loạt cập nhật mới, hướng Telegram trở thành SuperApp cạnh tranh với các Big Tech khác::\n\n1️⃣Tab News Feed: Như 1 MXH, gom bài từ các kênh đã theo dõi và gợi ý bài từ kênh mới trong mục \"For you\". Người dùng Premium được dùng trước.\n\n2️⃣AI Dictator trên Mac: Nhận lệnh bằng giọng nói để tóm tắt đoạn chat, soạn tin nhắn và thao tác với mini app.\n\n3️⃣Chạy bot và mini app free: Dev có thể đưa bot và mini app lên máy chủ Telegram qua BotFather, đỡ phải tự thuê máy chủ.\n\n4️⃣Telegram chạy nhanh hơn: Mở nhóm chat nhanh gấp 8 lần, cập nhật chat gấp 5 lần, tải video gấp 4 lần.\n\n5️⃣Staking $GRAM: Gram Wallet đã mở staking trong Telegram, với lợi suất dự kiến 16%/năm. Thưởng được cộng mỗi 18 giờ và có thể rút tùy ý.\n\n6️⃣Telemarket: Thị trường dự đoán do cộng đồng xây trên TON, dùng $GRAM để giao dịch theo kết quả sự kiện.\n\nDù đón tin tốt, $GRAM vẫn chẳng có chút tín hiệu tích cực nào vì bản chất $GRAM được định giá khá cao so với các đối thủ và áp lực mở khóa, lạm phát từ tokenomics.\nVà đặc biệt là 2 tin được hóng chờ nhất là Buyback Gram bằng doanh thu Telegram với lock vĩnh viễn nguồn cung mà không thấy a Durov nói gì..\n#j2team_news",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3275916456073785/",
-   "published_at": "2026-12-03T02:24:49+00:00",
-   "reactions": 2773,
-   "comments_count": 176,
-   "top_comments": [
-    {
-     "author": "Facebook user",
-     "text": "@[100030056619473:2048:Khôi Đăng Trần] siêu ứng dụng",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Ông anh mà gắn cục hồ quang ở ngực nữa là absolute cinema luôn",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Ông anh mặc áo ba lỗ lên thuyết trình quỷ thật :))))",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Không có dich tv như fb nhỉ",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Ton/Gram đòi so Eth và Sol khi 2 ô lớn này đã có nhiều sản phẩm thực",
-     "votes": 0
-    }
-   ]
-  },
-  {
-   "id": "3275915516073879",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "Tổng kết 2026:",
-   "content": "**Tổng kết 2026:**\nAnh em khoe Spotify Wrapped, Youtube Recap, Apple Music Replay của anh em tại đây** **👇\n\n#j2team_discussion",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3275915516073879/",
-   "published_at": "2026-12-03T02:23:45+00:00",
-   "reactions": 124,
-   "comments_count": 77,
-   "top_comments": []
-  },
-  {
-   "id": "3276096046055826",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "Chrome cập nhật giao diện mới cho phần menu 👀",
-   "content": "# Chrome cập nhật giao diện mới cho phần menu 👀\n\nCó thể thấy các nút tạo tab, cửa sổ và chế độ ẩn danh nổi bật và dễ nhấn hơn vì không còn là một dòng menu như trước, nhưng mà chắc mọi người cũng quen mấy phím tắt rồi.\n\nCòn ở dưới thì được chia thành 2 nhóm với màu nền khác nhau nên rất dễ nhìn: **Your Chrome** và **Tools and actions**.\n\n#j2team_news",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3276096046055826/",
-   "published_at": "2026-12-03T05:53:51+00:00",
-   "reactions": 127,
-   "comments_count": 6,
-   "top_comments": []
-  },
-  {
-   "id": "3275855926079838",
-   "group_id": "j2team.community",
-   "group_name": "J2TEAM Community",
-   "title": "📣 ĐIỂM TIN BUỔI SÁNG THỨ NĂM (03/12/2026)",
-   "content": "📣 ĐIỂM TIN BUỔI SÁNG THỨ NĂM (03/12/2026)\n\nChào buổi sáng cả nhà J2TEAM Community! Chúc mọi người một ngày mới làm việc và học tập tràn đầy năng lượng. Dưới đây là những tin tức công nghệ và an ninh mạng nổi bật nhất trên thế giới sáng nay để mọi người cùng cập nhật nhé!\n\n#j2team_news #mtdes23 #diemtinsang #news",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3275855926079838/",
-   "published_at": "2026-12-03T01:14:29+00:00",
-   "reactions": 139,
+   "title": "j2team_share",
+   "content": "#j2team_share\n\n# [Kế toán bây giờ không còn bắt buộc phải dùng Windows để ký số?]\n\n(Chưa phải bây giờ, bạn đã bị clickbait)\n\nChào mọi người,\n\nĐã khá lâu kể từ lần cuối mình đóng góp cho các dự án mã nguồn mở, lý do lớn nhất là vì mình không còn có thời gian cho các dự án OSS. Tuy nhiên, nhờ sự phát triển của AI (cụ thể là Claude), mình đã phát triển một công cụ mang tên OpenVNPKI (OVNP).\n\nOVNP là một phần mềm dùng Rust, tích hợp driver chạy trên Windows, macOS, và Linux, hỗ trợ phần lớn (chắc là thế) các USB Token ký số hiện nay tại VN. OVNP cũng có sẵn một máy chủ HTTP(S), JS SDK và phương thức trao đổi mở để các web developer có thể tích hợp ký số trên web một cách đơn giản và hoàn toàn miễn phí. Mình mong rằng OVNP sẽ góp phần làm mọi thứ trở nên dễ dàng hơn trong hệ sinh thái chuyển đổi số tại VN.\n\nDự án hiện đang trong giai đoạn 1, nghĩa là: Chạy được trước đã, tính sau.\n\nLink dự án: [https://github.com/CookieGMVN/OpenVNPKI](https://github.com/CookieGMVN/OpenVNPKI)\n\n## Hỏi đáp:\n\n**Vì sao lại hỗ trợ phần lớn?**: Hầu hết USB ký số hiện tại đều là rebranding (dân dã gọi là \"đè tem\"), còn lõi như nhau. 1 driver chung là điều khiển được tất.\n**Có phải là vibe code không?**: **Đúng**, nhưng sẽ có con người review code và test tính năng, chứ không tới mức ngủ trong lúc AI làm việc. Bằng chứng là bài viết này 100% do homo sapiens viết, và toàn bộ Issue, PR cũng như security report sẽ được trả lời bằng tay.\n**Vì sao lại dùng AI?**: Để dịch ngược driver của token, cũng như dịch ngược các tool ký của các web hiện tại. Việc dịch ngược là cần thiết vì hầu hết các tool và driver hiện nay chỉ hỗ trợ Windows. Thực hiện quá trình dịch ngược bằng tay sẽ tốn rất nhiều thời gian, và AI sẽ tăng tốc quá trình đó.\n**Có bảo mật không?**: Tùy quan điểm mỗi người, nhưng OVNP lưu toàn bộ dữ liệu trên máy, không có server tập trung. Thật ra bạn dùng AI để check mã nguồn vẫn được mà.\n**Chưa dùng được thì chia sẻ làm gì?**: Muốn lấy ý kiến của cộng đồng, bao gồm: Những trang mọi người hay dùng để ký, trải nghiệm ký số nên tối giản thế nào, ...\n**Thế thì ký thuế, dichvucong, ... kiểu gì?: **OVNP có sẵn giao thức ký số mở, nhưng khả năng dưới 1% các web hiện tại sẵn sàng chuyển đổi sang giao thức mở đó (ngay cả nhà cung cấp giấu tên nào đó còn thu phí SDK), vì thế OVNP sẽ hỗ trợ \"giả lập\" lại các phần mềm ký của các bên khác để mang lại trải nghiệm ký thống nhất và xuyên suốt.\n**Có tương lai hỗ trợ được toàn bộ chữ ký số tại VN không?**: Có thể, đấy chính là điểm mạnh của OSS: Mỗi người dùng một thiết bị, nhu cầu khác nhau, đóng góp chung vào một dự án. Tới lúc nó sẽ thành all-in-one thôi.\n\n**TL;DR**: Dự án OSS vibe code gom hết driver USB ký số lại thành 1 app duy nhất; Chưa chạy được; Đăng lên lấy ý kiến; Có con người giám sát; Bài này do người viết; Có giao thức mở; Giả lập các tool ký hiện tại.",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3281513972180700/",
+   "published_at": "2026-12-07T05:16:21+00:00",
+   "reactions": 14,
    "comments_count": 0,
    "top_comments": []
   },
   {
-   "id": "3275829572749140",
+   "id": "3280726755592755",
    "group_id": "j2team.community",
    "group_name": "J2TEAM Community",
-   "title": "Có lẽ cảm thấy phiên bản Rust chưa đủ đô, hôm nay team Laravel đã tiếp tục phát hành Laravel dành cho Go 😱. Sẽ không bất ngờ nếu t",
-   "content": "Có lẽ cảm thấy phiên bản Rust chưa đủ đô, hôm nay team Laravel đã tiếp tục phát hành Laravel dành cho Go 😱. Sẽ không bất ngờ nếu tương lai gần chúng ta có Laravel Java, Laravel NodeJS, Laravel Python....\n\nNếu bạn là fan của Laravel mà công ty không muốn dùng PHP, biết đâu đây là lúc để viết một bản đề xuất lên sếp thử nghiệm framework mới 😁\n\n#j2team_share",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3275829572749140/",
-   "published_at": "2026-12-03T00:42:19+00:00",
-   "reactions": 145,
-   "comments_count": 15,
+   "title": "Không có gì bất ngờ: Gemini 4 Cobalt SẮP RA MẮT!🐧",
+   "content": "# **Không có gì bất ngờ: Gemini 4 Cobalt SẮP RA MẮT!🐧 **\n\nNó đã xuất hiện trong chính kho lưu trữ (repository) Android trên GitHub của Google:\n* `gemini-4-cobalt-eap`\n* `gemini-4-argon`\n* `gemini-4-carbon`\n* `gemini-4-hydrogen`\n* `gemini-4-neon`\n\nKhông biết model mới có mạnh không nhưng từ ngày ra Neon thì mình thấy Gemhihi lại quá được việc, trong khi 6 astra thì ngoo đi đáng kể và siêu tốn token ( 1 promt bay ngay limit 5h gói plus).\n\nNguồn: X\n\n#j2team_share",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3280726755592755/",
+   "published_at": "2026-12-06T15:15:04+00:00",
+   "reactions": 157,
+   "comments_count": 25,
    "top_comments": []
   },
   {
-   "id": "2717272598730130",
+   "id": "3280805068918257",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "Kotatsu Desktop",
+   "content": "# **Kotatsu Desktop**\n\n**Kotatsu Desktop (Kotatsu Green) — Bản port từ ứng dụng đọc truyện tranh mã nguồn mở nổi tiếng trên Android lên Windows**\n\n**Một vài điểm nổi bật của bản Desktop này:**\n**- Giữ được hầu hết giao diện gốc của bản mobile , thêm một vài tính năng tùy chỉnh **\n\n**- Hơn 350 nguồn truyện tuyển chọn theo 5 ngôn ngữ chính,** kèm Bộ tìm kiếm nâng cao đa ngôn ngữ quét hơn 350 nguồn đang hoạt động (lọc chọn/loại trừ thể loại, trạng thái, số chương tối thiểu, độ tuổi, năm phát hành...).\n\n**- Trình đọc tối ưu cho chuột & bàn phím: **giữ Ctrl + cuộn chuột để phóng to/thu nhỏ mượt đúng vị trí con trỏ , nói chung là mượt ngang dùng trackpad để vuốt .\n\n**- Chà ngang để tẩy ảnh (Wipe to Erase) fork từ kotatsu redo: **quẹt chuột lên banner quảng cáo hoặc khung ảnh thừa rồi xác nhận, app tự động ẩn khung đó ở mọi chương về sau.\n\n**- Thay thế nguồn thông minh: **khi nguồn cũ lỗi hoặc chậm, chuyển sang nguồn mới là mang theo trọn bộ lịch sử, đúng chương/trang đang đọc dở, yêu thích và dấu trang.\n\n**- Tự động đồng bộ tiến trình qua Wi-Fi nội bộ (LAN) giữa bản Windows và app Kotatsu Green Android cùng mạng (tham khảo từ local send ) — **không cần đăng nhập hay server bên thứ ba, hỗ trợ nhập/xuất file backup .bk.zip tương thích hoàn toàn với Android.\n\n**- Rất nhẹ máy: **xây trên Tauri (Rust + WebView2 có sẵn trên Windows) thay vì Electron; bộ cài chỉ ~47 MB, tiến trình app chỉ quanh 30–40 MB RAM, cầu nối parser tự thu hồi RAM khi nghỉ và gần như 0% CPU lúc rảnh .\n\n**Link tải bản cài Windows (.exe), Portable (.zip) và Kotatsu Green Android (.apk):**\n\n**- Trang dự án : **[https://github.com/maxleverup/kotatsu-desktop](https://github.com/maxleverup/kotatsu-desktop)\n\n**- Tải trực tiếp : **[https://github.com/maxleverup/kotatsu-desktop/releases/tag/v0.61.0](https://github.com/maxleverup/kotatsu-desktop/releases/tag/v0.61.0)\n\n**Dự án làm vui vui lúc rảnh nên sẽ ít cập nhật ae nhé !**\n**#j2team_share**",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3280805068918257/",
+   "published_at": "2026-12-06T16:21:56+00:00",
+   "reactions": 123,
+   "comments_count": 18,
+   "top_comments": [
+    {
+     "author": "Facebook user",
+     "text": "t dùng luôn mihon tweak local remote server =)) 12k manga, fetch bookmark meta,v.v. đủ hết khá thơm\nfull reponsive web =)) mỗi tội giờ đám phim AI nó đớp hết tg r... :v",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "nhưng nếu dùng cùng nguồn thì dùng thằng suwayomi luôn chứ làm cái kotatsu làm gì nữa nhỉ",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Hay á, mình thử fork lại cái này cho mđs coi sao",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Thật à, tôi khá sốc đó :v",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "App android bị lỗi kiếm truyện mà hiện lỗi mạng thì fix sao v ạ",
+     "votes": 0
+    }
+   ]
+  },
+  {
+   "id": "3281316762200421",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "📣 ĐIỂM TIN BUỔI SÁNG THỨ HAI (07/12/2026)",
+   "content": "📣 ĐIỂM TIN BUỔI SÁNG THỨ HAI (07/12/2026)\n\nChào buổi sáng cả nhà J2TEAM Community! Chúc mọi người một ngày mới làm việc và học tập tràn đầy năng lượng. Dưới đây là những tin tức công nghệ và an ninh mạng nổi bật nhất trên thế giới sáng nay để mọi người cùng cập nhật nhé!\n\n#j2team_news #mtdes23 #diemtinsang #news",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3281316762200421/",
+   "published_at": "2026-12-07T01:34:16+00:00",
+   "reactions": 203,
+   "comments_count": 3,
+   "top_comments": []
+  },
+  {
+   "id": "3281295845535846",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "Windows đang thử nghiệm một thay đổi nhỏ trong File Explorer:",
+   "content": "Windows đang thử nghiệm một thay đổi nhỏ trong File Explorer:\nKhi bạn thao tác trên thư mục mà không được vì đang bị chương trình khác chiếm dụng, giờ tên thư mục sẽ hiện rõ luôn. Trước đây toàn phải đoán mò, giờ tiện hơn hẳn 😄\n\n#j2team_community",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3281295845535846/",
+   "published_at": "2026-12-07T01:09:58+00:00",
+   "reactions": 580,
+   "comments_count": 70,
+   "top_comments": []
+  },
+  {
+   "id": "2722040194920037",
    "group_id": "machinelearningcoban",
    "group_name": "Forum Machine Learning cơ bản",
-   "title": "Hôm nay mình công bố Eliana-ASR-1.0-vi (353 triệu tham số), model mở nhận dạng giọng nói tiếng Việt đầu tiên trong họ Eliana.",
-   "content": "Hôm nay mình công bố Eliana-ASR-1.0-vi (353 triệu tham số), model mở nhận dạng giọng nói tiếng Việt đầu tiên trong họ Eliana.\n\nCùng một bộ trọng số chạy được cả nhận dạng offline lẫn streaming (đoạn 0,48 giây). Model chạy trực tiếp trên CPU laptop, không cần GPU, audio không rời khỏi máy: streaming nhanh khoảng 3 lần thời gian thực, file 60 giây mất khoảng 2–3 giây.\n\nMình cũng mở bộ đánh giá **vi-asr-bench **(14 tập test) chạy lại các model trên cùng audio. Trên 8 tập test công khai nhóm A (Bud500, Common Voice 17, FLEURS, GigaSpeech 2, LSVSC, PhoAudiobook, ViMD, VIVOS), Eliana có lỗi thấp nhất trong hạng model mở streaming dưới 400 triệu tham số:\n\n- Offline: WER 4,70% (thấp hơn model đứng sau gần nhất 0,81 điểm: 4,70 so với 5,51)\n\n- Streaming: WER 5,43% (thấp hơn 0,54 điểm: 5,43 so với 5,97)\n\nCài đặt: pip install eliana-asr\n\nSắp tới mình sẽ cải thiện phần chuyên ngành, làm phiên thêm bản nhẹ hơn chạy trên edge. \n\nLink tải, trang giới thiệu và bộ đánh giá mình để ở comment. Mong mọi người dùng thử và góp ý thêm.",
-   "url": "https://facebook.com/groups/machinelearningcoban/permalink/2717272598730130/",
-   "published_at": "2026-12-03T11:52:08+00:00",
-   "reactions": 206,
-   "comments_count": 33,
+   "title": "Em tìm đồng đội/ hoặc xin được vào team oánh Name That LLM kaggle competition ạ, hiện e đã có pipeline riêng, dataset em tạo từ cu",
+   "content": "Em tìm đồng đội/ hoặc xin được vào team oánh Name That LLM kaggle competition ạ, hiện e đã có pipeline riêng, dataset em tạo từ cuộc thi đã được gold medal, có những insights riêng và cửa sáng có thể thành công cao, gặt nỗi tháng này bị restricted nhiều nguồn GPU, sẵn sàng share tiền API, tiền bạc ko phải vấn đề miễn sao đc học hỏi nhiều hơn, em sẵn sàng đóng góp ạ\nƯu tiên anh em sẵn GPU và đang join cuộc thi là được ạ, ae vui vẻ là chính học hỏi là chính k đặt nặng vấn đề giải vàng. Target bạc upper là vui",
+   "url": "https://facebook.com/groups/machinelearningcoban/permalink/2722040194920037/",
+   "published_at": "2026-12-07T10:58:21+00:00",
+   "reactions": 22,
+   "comments_count": 7,
+   "top_comments": []
+  },
+  {
+   "id": "1529226975780478",
+   "group_id": "vgu.tech.alumni",
+   "group_name": "VGU Tech Alumni",
+   "title": "[ Kỹ sư SpaceX ship 3.000 PR một tháng: 70% lượng token không dùng để viết code, mà để chứng minh code chạy đúng ]",
+   "content": "# **[ Kỹ sư SpaceX ship 3.000 PR một tháng: 70% lượng token không dùng để viết code, mà để chứng minh code chạy đúng ]**\n\nNguồn: Video \"SpaceX Engineer Explains: The New Rules of Building With AI\" - kênh Nate Herk | AI Automation \n\nTL;DR:\n* Chi phí dùng AI tạo ra code đã giảm gần như bằng 0, nhưng chi phí để biết có nên tin vào đoạn code đó hay không thì vẫn y nguyên. Dev xài Coding Agent viết code nhiều gấp 8 lần, nhưng tốc độ ship thực tế chỉ tăng khoảng 30% vì bị kẹt cứng ở khâu Code Review.\n* Lauren Tan (kỹ sư team Grokbot tại SpaceX) ship 3.000 Pull Request trong một tháng và cả team ship 11.000 PR với tỷ lệ phải revert chỉ khoảng 0.5%. Bí quyết nằm ở việc đổ 70% lượng token vào khâu Verification thay vì viết thêm code.\n* Thay đổi tư duy lớn nhất cho năm 2027 là ngừng việc chỉ chăm chăm sửa prompt hay đổi model, mà chuyển sang xây các lớp kiểm chứng tự động mang tính tất định (Deterministic Check) để hệ thống tự chặn lỗi.\n\n==============================\n\nMới xem xong bài phân tích khá cuốn về cách các kỹ sư ở SpaceX, Anthropic và giới làm công cụ AI đang vận hành Coding Agent ở quy mô lớn, thấy đúng trúng tim đen của anh chị em làm kỹ thuật dạo gần đây nên ngồi tóm lại chia sẻ với mọi người.\n\nTại hội nghị AI Engineer vừa rồi, Lauren Tan — kỹ sư thuộc team Grokbot tại SpaceX — có chia sẻ một con số nghe khá sốc: tháng vừa rồi một mình cô đẩy 3.000 Pull Request (yêu cầu gộp code) lên production. Hồi 2024, mỗi sáng đi làm cô chỉ review tầm 3 PR của đồng nghiệp, còn bây giờ hàng đợi review lên tới 300 PR. Mỗi kỹ sư giờ giống như đang quản lý một đội vài trăm agent chạy song song.\n\nĐiều thú vị nhất nằm ở chỗ tiền token chảy đi đâu. Cả Lauren lẫn Armin Ronacher (tác giả framework Flask) đều xác nhận một con số giống nhau: khoảng **70% lượng token mỗi ngày** của họ dùng cho **Verification** (xác minh chất lượng), chứ không phải để gen tính năng mới.\n\nLý do thì Laurie Voss (đồng sáng lập npm) gói gọn trong một câu rất đắt: chi phí sản xuất ra một đoạn code \"trông có vẻ hợp lý\" đã sụp đổ, nhưng chi phí để biết mình có nên tin đoạn code đó hay không thì chẳng giảm đi chút nào. Thực tế cho thấy dev bật Coding Agent viết ra lượng code gấp 8 lần bình thường, nhưng tốc độ ship sản phẩm chỉ nhanh hơn khoảng 30%. Mọi thứ dồn ứ hết lại ở khâu Code Review, vì một thay đổi lớn do agent đẻ ra có thể ngốn cả tuần của một kỹ sư để đọc hiểu và kiểm tra cho kỹ.\n\nNếu vẫn xử lý chuyện này bằng cách ngồi sửa prompt hay chờ model mới thông minh hơn, anh chị em sẽ mãi là cái nút cổ chai. Từ kinh nghiệm của Lauren Tan, Boris Cherny (tác giả Claude Code) và nhiều kỹ sư khác, có 5 nguyên tắc mới để đẩy phần lớn gánh nặng kiểm tra sang cho chính hệ thống tự làm.\n\n**1. Xong nghĩa là phải có bằng chứng**\n\nBản tính của mấy con agent như Claude là cứ thấy mọi thứ \"có vẻ ổn\" là tự động dừng lại báo cáo hoàn thành. Nếu bạn không đưa cho nó công cụ để tự chạy kiểm tra, chính bạn sẽ biến thành bộ test suite chạy bằng cơm.\n\nMuốn agent làm việc nghiêm túc, yêu cầu cuối cùng của mọi task phải là: chứng minh cho tôi thấy nó chạy đúng. Và đừng nói chung chung kiểu \"chạy pass hết test là được\", mà phải định nghĩa rõ bằng chứng trông như thế nào. Làm web thì phải chụp screenshot trang đang chạy thật, bấm hết nút và link để chắc chắn không gãy; làm báo cáo thì phải đối chiếu từng con số ngược về bảng tính gốc. Boris Cherny ước tính chỉ riêng việc cấp cho Claude một cơ chế tự xác minh đã đủ kéo chất lượng đầu ra lên gấp 2 đến 3 lần.\n\n**2. Bắt AI dùng sản phẩm giống hệt người thật**\n\nUnit test hay type check xanh lè chưa bao giờ là bằng chứng đảm bảo tính năng chạy đúng ý đồ người dùng. Thứ chốt hạ vẫn luôn là bước kiểm tra thủ công sau cùng, và việc của mình là giao luôn bước đó cho agent.\n\nClaude Code hiện có sẵn `verify` skill: lần đầu chạy nó sẽ tự mở ứng dụng, kiểm tra đúng thay đổi bạn vừa làm trên giao diện thật, rồi lưu lại các bước đã chạy thành công để lần sau cứ thế tái sử dụng. Team của Lauren còn làm thêm một thứ gọi là **Feature Map** (bản đồ tính năng mô tả từ góc nhìn người dùng), giúp agent hiểu ngay bạn đang nói tới cái gì khi bạn chỉ đạo kiểu \"chỉnh lại chỗ thanh bên trái\" mà không cần đoán mò. Hay như ở Cognition (công ty làm Devin), agent mở PR xong sẽ gửi kèm luôn một đoạn video quay lại bằng chứng lỗi đã được sửa để gửi thẳng cho khách hàng xem.\n\n**3. Đứa làm không được làm đứa chấm điểm**\n\nMột điểm yếu kinh điển của LLM là cực kỳ dễ dãi và thiên vị khi tự chấm bài của chính mình. Tác giả video từng làm một bài test thực tế: bắt Claude thêm một tính năng mới vào app lặp đi lặp lại 100 vòng, cuối mỗi vòng phải tự test trên trình duyệt và báo cáo xem app còn ổn không. Con Claude làm việc đó báo \"mọi thứ hoạt động bình thường\" tới 73 lần. Nhưng khi thả một con Claude thứ hai ở phiên mới hoàn toàn vào kiểm tra toàn bộ ứng dụng sau mỗi vòng, con thứ hai lôi ra hàng loạt bug mà con đầu tiên chẳng hề nhắc tới.\n\nMatt Pocock cũng chỉ ra rằng dấu tick xanh của **CI** (hệ thống tích hợp liên tục) vẫn có thể đánh lừa bạn, vì Coding Agent rất hay có tật viết bài test kiểu chép lại y nguyên logic đoạn code nó vừa sinh ra để đảm bảo test luôn pass. Cách giải quyết là tách hẳn ngữ cảnh: dùng lệnh `/code-review` mở một session trắng tinh chưa từng thấy đoạn chat cũ để soi lại code, hoặc đẩy code của Claude sang cho model khác như OpenAI Codex kiểm tra chéo. Hai model khác nhau thường có điểm mù khác nhau nên bắt lỗi chéo rất hiệu quả.\n\n**4. Phân biệt One-way door và Two-way door để giữ sức**\n\nDù tự động hóa tốt tới đâu, mắt người vẫn không thể và không nên soi từng dòng code. Cách lọc đơn giản nhất là hỏi xem thay đổi này là **One-way door** (cửa một chiều) hay **Two-way door** (cửa hai chiều).\n\nCửa một chiều là những hành động làm xong không có nút quay lại: gửi email cho khách hàng, xóa dữ liệu, chuyển tiền thanh toán, publish nội dung ra bên ngoài. Tác giả video từng dính một cú nhớ đời khi agent tự động gửi email mã giảm giá chưa ai duyệt cho 150.000 người. Với những chỗ này, bắt buộc phải có người duyệt hoặc chặn cứng ở t",
+   "url": "https://facebook.com/groups/vgu.tech.alumni/permalink/1529226975780478/",
+   "published_at": "2026-12-07T14:23:43+00:00",
+   "reactions": 21,
+   "comments_count": 1,
    "top_comments": [
     {
      "author": "Facebook user",
-     "text": "Đẳng cấp quá em zai",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "cũng được đấy bro 😆🫶",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Có nhận được vừa tiếng việt nhưng thỉnh thoảng có từ tiếng anh ko bạn?",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "con này ăn được whisper ko bạn",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Model đỉnh đó em zai. Anh vừa test thử.",
+     "text": "Full video ở đây cho mọi người xem thêm https://www.youtube.com/watch?v=M7DZS0WnrGA",
      "votes": 0
     }
    ]
-  },
-  {
-   "id": "1524861549550354",
-   "group_id": "vgu.tech.alumni",
-   "group_name": "VGU Tech Alumni",
-   "title": "CI/CD với Github Actions và Docker Compose",
-   "content": "CI/CD với Github Actions và Docker Compose",
-   "url": "https://facebook.com/groups/vgu.tech.alumni/permalink/1524861549550354/",
-   "published_at": "2026-12-03T14:06:26+00:00",
-   "reactions": 0,
-   "comments_count": 0,
-   "top_comments": []
   }
  ]
 }
