@@ -1,179 +1,195 @@
 {
- "generated_at": "2026-12-07T22:53:50.760160+00:00",
+ "generated_at": "2026-12-08T22:53:43.429115+00:00",
  "items": [
   {
-   "id": "2618844245207546",
+   "id": "2618483118576992",
    "group_id": "vnjug",
    "group_name": "Vietnam Java User Group",
-   "title": "Hi mọi người, mình có một vài thắc mắc liên quan tới cách một model vận hành cũng như các cái tools của tụi nó:",
-   "content": "Hi mọi người, mình có một vài thắc mắc liên quan tới cách một model vận hành cũng như các cái tools của tụi nó:\n* Khi mình ra lệnh để nó search nhiều website, sources, data,.. khác nhau kèm theo câu \"không confirmation bias, không suy luận từ tiêu đề, chỉ đọc từ nguồn mà thực sự truy cập được\" thì có đảm bảo là outcomes có thể tin cậy 99% và thông tin không bị sai lệch không ? \n* Liên quan tới toán học, hàm số: những bài toán hồi quy, tính xác suất, thống kê từ nhiều dữ liệu khác nhau thì làm sao để cho nó đạt kết quả chính xác, giá trị cao nhất và trung thực nhất (mặc dù bản thân không giỏi toán cao cấp) ? \n* Với lại websites, sources hay data thì được viết bằng nhiều ngôn ngữ, framework khác nhau và được published trên Search Engine thì plugins hay tools hợp lý có thực sự khiến cho AI agent đạt được hiệu suất cao khi web search và suy luận không ? Nếu không thì mình có cách nào để tăng hiệu quả không ? \n\nEm xin cám ơn mọi người",
-   "url": "https://facebook.com/groups/vnjug/permalink/2618844245207546/",
-   "published_at": "2026-12-07T12:36:06+00:00",
-   "reactions": 2,
-   "comments_count": 3,
-   "top_comments": [
-    {
-     "author": "Facebook user",
-     "text": "1,2. Không bao giờ đảm bảo được outcomes nhất là sử dụng mấy models của chatgpt, cay bọn này làm mất thời gian. Một số APIs hoặc harness với RAG có hỗ trợ grounding thì sẽ đỡ tự bịa hơn (hallucination).\n3. Data càng nhiều, càng loạn thì context càng loãng, tốt nhất là đi theo workflow từng bước với eval và hitl tuỳ bài toán. Nói chung làm 1 vài người dùng hoặc feature không quan trọng thì ok, còn để chính xác tuyệt đối cho các feature ảnh hướng lớn thì khó.",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "1. Không",
-     "votes": 0
-    }
-   ]
-  },
-  {
-   "id": "2618741988551105",
-   "group_id": "vnjug",
-   "group_name": "Vietnam Java User Group",
-   "title": "Bảo mật API trong Spring Boot luôn là thử thách lớn với bất kỳ lập trình viên nào. Đã đến lúc nâng cấp hệ thống của bạn lên một tầ",
-   "content": "Bảo mật API trong Spring Boot luôn là thử thách lớn với bất kỳ lập trình viên nào. Đã đến lúc nâng cấp hệ thống của bạn lên một tầm cao mới với kỹ thuật phân quyền chuyên nghiệp.\n\n🔐 Hiểu rõ cách hoạt động của cơ chế phân quyền dựa trên Role và Permission trong hệ thống thực tế.\n🚀 Tích hợp thư viện JWT để xác thực người dùng mượt mà và an toàn tuyệt đối.\n⚡ Ứng dụng mạnh mẽ annotation @PreAuthorize để kiểm soát quyền hạn ngay từ tầng phương thức.\n🛡️ Xây dựng các lớp bảo vệ vững chắc, ngăn chặn triệt để các hành vi truy cập trái phép.\n💡 Tối ưu hóa mã nguồn sạch, dễ bảo trì và mở rộng khi dự án phình to.\n\nBạn thường dùng phương pháp nào để phân quyền trong các dự án Spring Boot của mình?\n\n👉 Xem chi tiết link dưới comment",
-   "url": "https://facebook.com/groups/vnjug/permalink/2618741988551105/",
-   "published_at": "2026-12-07T10:46:34+00:00",
-   "reactions": 8,
+   "title": "[JDK 28] Chính thức khóa danh sách tính năng: Structured Concurrency & PEM API lên Final, AOT biên dịch machine code, ZGC tự co gi",
+   "content": "**[JDK 28] Chính thức khóa danh sách tính năng: Structured Concurrency & PEM API lên Final, AOT biên dịch machine code, ZGC tự co giãn Heap và Value Classes lần đầu Preview!**\n\nNếu anh em đang theo dõi lộ trình Java để cân nhắc bản nâng cấp tiếp theo hoặc xem nền tảng JVM đang dịch chuyển về đâu, **JDK 28** là một cột mốc rất đáng đọc kỹ. Phiên bản này vừa bước vào **Rampdown Phase 1** (giai đoạn đóng băng danh sách tính năng, không thêm mới nữa) và đã có bản **Early Access (EA)** để tải về dùng thử.\n\nTrong tập *Inside Java Newscast #118* (ngày 05/12/2026), Nicolai Parlog (Java Developer Advocate tại Oracle) đã điểm lại toàn bộ các **JEP** (*JDK Enhancement Proposal* — đề xuất cải tiến chính thức của OpenJDK) trong JDK 28 và gọi thẳng đây là *\"bản phát hành ngầu nhất kể từ JDK 21\"*.\n\nĐể anh em dễ phân biệt thứ gì có thể lên kế hoạch áp dụng sớm trên production và thứ gì cần bật cờ thử nghiệm, mình tổng hợp đầy đủ toàn bộ nội dung tập này theo 3 nhóm trạng thái: **Final** (chính thức), **Preview** (xem trước, cần bật cờ --enable-preview) và **Incubator** (ươm tạo, cần thêm module riêng).\n\n**PHẦN 1: CÁC TÍNH NĂNG CHÍNH THỨC (FINAL) — DÙNG ĐƯỢC NGAY KHÔNG CẦN CỜ PREVIEW**\n\n**1. Structured Concurrency chính thức hoàn thiện (JEP 543)**\n\nSau **5 năm** đi qua nhiều vòng ươm tạo và xem trước, Structured Concurrency (lập trình đồng thời có cấu trúc) cuối cùng cũng lên Final. Lưu ý là hình hài API đã thay đổi rất nhiều trong suốt 5 năm đó, thậm chí khác đáng kể ngay cả so với bản preview trên JDK 25.\n\nCơ chế cốt lõi của API bản chính thức gói gọn trong 4 bước:\n\n* **Mở scope bằng try-with-resources:** Bạn gọi StructuredTaskScope.open() bên trong khối try (...). Quy tắc vàng là khi chương trình thoát khỏi khối try này, mọi luồng con do scope tạo ra chắc chắn đã kết thúc — chấm dứt cảnh các luồng \"mồ côi\" (stray threads) tiếp tục chạy ngầm và làm hỏng dữ liệu dùng chung.\n* **Tách tác vụ bằng fork:** Trong scope, bạn gọi scope.fork(...) (ví dụ scope.fork(this::fetchUser) và scope.fork(this::fetchOrder)). Mỗi tác vụ con chạy trên một **virtual thread** (luồng ảo siêu nhẹ của JVM) mới và trở thành con của luồng hiện tại. Quan hệ cha-con này hiển thị rõ trong thread dump, giúp việc debug hệ thống đa luồng dễ hơn nhiều. Chỉ luồng hiện tại mới được fork trên scope đó; nếu tác vụ con muốn tách nhỏ việc tiếp, nó phải tự mở một StructuredTaskScope riêng.\n* **Chờ và gom kết quả bằng join:** Sau khi fork xong, bạn gọi scope.join(). Nếu thành công, join() trả về kết quả; nếu thất bại, nó ném exception để bạn xử lý gọn trong khối catch.\n* **Tùy biến điều kiện thành công bằng Joiner:** Thế nào là \"thành công\", gom kết quả ra sao và báo lỗi kiểu gì đều do đối tượng Joiner quyết định. Nếu gọi open() không truyền tham số, Joiner mặc định yêu cầu **mọi tác vụ con đều phải thành công**. Bạn hoàn toàn có thể chọn hoặc tự viết Joiner khác — ví dụ chạy 3 nguồn dự đoán song song (stats, llm, johnInMarketing) với new RequireSuccesses<>(2) để lấy 2 kết quả đầu tiên thành công thành một List<String>, hoặc ném TooFewSuccessesException nếu không đủ.\n\nThiết kế của Joiner thể hiện trực tiếp qua **3 tham số kiểu (type parameters)** trên StructuredTaskScope<T, R, X> và Joiner<T, R, E>:\n\n* T: kiểu dữ liệu mà mỗi tác vụ con (subtask) trả về.\n* R: kiểu kết quả cuối cùng mà join() trả về.\n* X (hoặc E): kiểu exception mà join() ném ra khi thất bại.\n\nNgoài luồng cơ bản này, API còn hỗ trợ cấu hình scope (như custom thread factory), cơ chế hủy tác vụ (cancellation), xử lý lỗi và lồng ghép nhiều scope trong các cây tác vụ lớn.\n\n**2. PEM API chính thức (JEP 542)**\n\nSau **3 vòng preview**, Java đã có API chuẩn để xử lý định dạng **PEM** (*Privacy-Enhanced Mail*). Đây là định dạng văn bản quen thuộc dùng để trao đổi khóa mật mã, chứng chỉ số và danh sách thu hồi chứng chỉ giữa các hệ thống, đặc biệt thuận tiện khi có con người sao chép hoặc cấu hình.\n\nCách tổ chức API rất gọn:\n\n* Các đối tượng mật mã phù hợp đều mở rộng hoặc implement một **marker interface** mới (interface rỗng, không có method) tên là BinaryEncodable, gồm subinterface AsymmetricKey và các class KeyPair, PKCS8EncodedKeySpec, X509EncodedKeySpec, EncryptedPrivateKeyInfo, X509Certificate, X509CRL, PEM.\n* Toàn bộ logic mã hóa/giải mã nằm trong 2 class mới là PEMEncoder và PEMDecoder, cho phép chuyển qua lại giữa các đối tượng BinaryEncodable với mảng byte[] hoặc String (ví dụ PEMEncoder.of().encodeToString(crypto) và PEMDecoder.of().decode(pem)).\n\n**Một chi tiết thiết kế cực kỳ thú vị cho anh em viết thư viện:** BinaryEncodable được khai báo là sealed interface (interface giới hạn các kiểu được phép kế thừa hoặc implement) để ngăn việc ai đó gắn bừa implements BinaryEncodable lên một class bất kỳ — việc đó vừa vô nghĩa vì class ngoài không thể tự tham gia cơ chế encode/decode, vừa gây hiểu nhầm.\n\nTuy nhiên, JDK lại cố tình đưa vào một implementation nội bộ không public (trên Javadoc ghi chú là *not exhaustive*). Hệ quả là khi bạn dùng switch trên một biến BinaryEncodable, bạn không thể liệt kê hết mọi trường hợp mà **luôn bắt buộc phải có nhánh default**.\n\n* **Vì sao lại thiết kế vậy?** Để tương lai JDK có thể thêm loại đối tượng mã hóa mới mà không làm lỗi biên dịch (compile error) trên code hiện có của người dùng.\n* **Trade-off:** Theo góc nhìn **Data-Oriented Programming** (lập trình hướng dữ liệu), đây là điểm hơi tiếc — vì người ta vốn muốn compiler báo lỗi ngay khi có kiểu mới xuất hiện để không bỏ sót nhánh xử lý. Nhưng điều đó chỉ hợp lý khi bạn kiểm soát toàn bộ client hoặc chấp nhận phá vỡ tương thích. JDK không làm cả hai, nên chọn cách này — và Nicolai coi đây là một khuôn mẫu (blueprint) đáng học hỏi cho bất kỳ tác giả thư viện/framework nào gặp bài toán tương tự.\n\n**3. Nâng cấp lớn cho Garbage Collection: ZGC và Shenandoah (JEP 546, 545, 535)**\n\nBộ thu gom rác (**GC** — *Garbage Collector*) **ZGC** nhận hai nâng cấp lớn về quản lý bộ nhớ và tốc độ khởi động:\n\n* **Adaptive Heap Sizing (JEP 546):** ZGC giờ có thể tự động co giãn kích thước vùng nhớ Heap dựa trên nhu ",
+   "url": "https://facebook.com/groups/vnjug/permalink/2618483118576992/",
+   "published_at": "2026-12-07T05:18:27+00:00",
+   "reactions": 33,
    "comments_count": 1,
-   "top_comments": []
-  },
-  {
-   "id": "2617871478638156",
-   "group_id": "vnjug",
-   "group_name": "Vietnam Java User Group",
-   "title": "[Toàn cảnh báo cáo Datadog 2026] Thực tế vận hành hàng trăm nghìn Java service: Đâu là chỗ tối ưu rẻ nhất mà nhiều team đang bỏ qu",
-   "content": "**[Toàn cảnh báo cáo Datadog 2026] Thực tế vận hành hàng trăm nghìn Java service: Đâu là chỗ tối ưu rẻ nhất mà nhiều team đang bỏ quên?**\n\nNhắc tới Java, ngoài kia vẫn còn không ít định kiến cũ: deploy cồng kềnh, khựng ứng dụng kéo dài vì dọn bộ nhớ, hay hệ sinh thái chậm đổi mới. Khảo sát Developer Survey 2025 của Stack Overflow cũng cho thấy mức độ muốn chuyển sang dùng Java của lập trình viên thấp hơn các ngôn ngữ như Python, Go hay Rust.\n\nThế nhưng, số liệu production thực tế lại kể một câu chuyện rất khác.\n\nTháng 12/2026, Datadog vừa công bố báo cáo **State of Java 2026**, tổng hợp dữ liệu từ hàng trăm nghìn Java service đang chạy thật trên môi trường production. Mình đọc hết toàn bộ báo cáo kèm phần phương pháp đo và thấy một bức tranh rất thực tế: Java vẫn là ngôn ngữ chạy nhiều nhất trên hạ tầng Datadog giám sát và đang hiện đại hóa mạnh mẽ trên nền tảng ổn định. Dù vậy, vẫn còn những \"lỗ hổng vận hành\" tối ưu cực rẻ mà phần lớn team lại đang bỏ qua.\n\nDưới đây là toàn bộ 8 phát hiện cốt lõi cùng bối cảnh đo lường từ báo cáo, sắp xếp theo đúng những quyết định mà anh em backend thường phải cân nhắc.\n\n**1. Java 21 đã vượt Java 17 — nâng cấp bản hỗ trợ dài hạn (LTS) giảm tail latency gần 4 lần và vá lỗi tốt hơn hẳn**\n\n**OpenJDK** (dự án mã nguồn mở phát triển nền tảng Java) ra mắt phiên bản mới mỗi 6 tháng, nhưng thực tế doanh nghiệp gần như không nâng cấp theo nhịp đó. Có tới **96%** service production chọn chờ các bản **LTS** (Long-Term Support — các bản được hỗ trợ dài hạn về bảo mật và hiệu năng, gồm Java 8, 11, 17, 21 và 25):\n\n* **Java 21** chính thức dẫn đầu với **40%** thị phần, vượt qua **Java 17 (31%)**.\n* **Java 25** mới ra mắt từ tháng 9/2025 nhưng đã nhanh chóng đạt **9%**.\n* **Java 11 (9%)** và **Java 8 (7%)** cộng lại vẫn còn **16%** dù đã rất cũ (Oracle vẫn cam kết hỗ trợ Java 8 tối thiểu đến năm 2030).\n\nNâng cấp lên bản LTS mới mang lại lợi ích rõ rệt ở hai mặt: tính năng mới và tốc độ phản hồi. Chẳng hạn, **virtual threads** trên Java 21 (luồng siêu nhẹ do **JVM** — Java Virtual Machine, máy ảo thực thi mã Java — quản lý) giúp mô hình một thread cho mỗi request mở rộng tải mà không cần viết lại toàn bộ ứng dụng sang **lập trình reactive** (kiểu xử lý bất đồng bộ theo luồng sự kiện).\n\nXét **p99 latency** (mốc thời gian phản hồi mà 99% request hoàn tất nhanh hơn — thước đo phản ánh **tail latency**, tức độ trễ của nhóm request chậm nhất khi hệ thống gặp tải), mức trung vị giữa các service giảm dần qua từng thế hệ:\n\n* **Java 8:** 230 ms\n* **Java 11:** 145 ms\n* **Java 17:** 83 ms\n* **Java 21:** 64 ms\n\nTức là tail latency cải thiện gần 4 lần giữa Java 8 và Java 21. Có thể anh em sẽ đặt câu hỏi: liệu có phải do các app viết trên Java mới dùng framework nhẹ hơn không?\n\nDatadog đã kiểm chứng bằng cách giữ nguyên một nhóm là các service dùng hệ sinh thái Spring (gồm cả Spring Boot và Spring truyền thống, ở mức lưu lượng tương đương): p99 latency trung vị vẫn giảm mạnh từ **333 ms trên Java 8** xuống còn **61 ms trên Java 21**. Điều này gợi ý rằng riêng những tối ưu bên trong JVM qua các thế hệ đã mang lại mức cải thiện lớn ngay cả trước khi sửa dòng code nào.\n\nMột điểm đáng giật mình nữa là thói quen vá lỗi bảo mật (patch). Chạy bản Java cũ vẫn còn trong vòng đời LTS không tự tạo ra lỗ hổng, nhưng **chậm cập nhật bản vá** thì có. Java phát hành bản vá theo từng quý, và dữ liệu cho thấy bản càng cũ thì càng bị \"bỏ quên\":\n\n* **Java 25:** Khoảng 90% đang ở bản mới nhất hoặc chỉ trễ 1 bản vá (trung vị trễ **0 bản**).\n* **Java 21:** Trung vị trễ **2 bản vá**.\n* **Java 17:** Trung vị trễ **5 bản vá**.\n* **Java 8:** Trung vị trễ **8 bản vá** (có 20% luôn cập nhật mới nhất, nhưng một nhóm còn lớn hơn đang trễ trên 10 bản).\n* **Java 11:** Trung vị trễ tới **10 bản vá**, tương đương khoảng **2,5 năm lỗi thời**.\n\nKhác với việc nâng cấp phiên bản lớn, cập nhật patch hầu như không yêu cầu sửa code. Để service trễ tới 2,5 năm bản vá đồng nghĩa với việc phơi bày hệ thống trước các lỗ hổng bảo mật đã công khai và vi phạm thời hạn khắc phục của đa số tiêu chuẩn tuân thủ (compliance).\n\n**2. Thị phần các bản đóng gói Java (JDK) chia nhỏ, nhưng 98,5% vẫn chạy chung một JVM là HotSpot**\n\nJava là một bộ đặc tả kỹ thuật, không phải một sản phẩm duy nhất. Nhiều nhà cung cấp đóng gói bản **JDK** (Java Development Kit — bộ công cụ phát triển và môi trường chạy Java) riêng, quyết định vòng đời hỗ trợ, giấy phép, nền tảng tương thích và các tính năng đi kèm.\n\nThị phần JDK không tập trung vào một cái tên duy nhất:\n\n* **Nhóm dẫn đầu:** **Eclipse Temurin/Adoptium** chiếm **35%**, bám sát ngay sau là **Amazon Corretto** với **33%**.\n* **Nhóm còn lại:** các bản build **OpenJDK** không gắn tên nhà cung cấp cụ thể chiếm **9%**, **Red Hat** 7%, **Azul Zulu** 6%, **Oracle** 6%, **BellSoft** 2%, **GraalVM** 1% và các bản khác 1%.\n\nTuy nhiên, chọn nhà cung cấp JDK hiếm khi làm thay đổi bộ máy thực thi bên dưới. Có tới **98,5%** Java service chạy trên **HotSpot** — cùng một JVM cốt lõi quản lý bộ nhớ và biên dịch tối ưu các đoạn code chạy thường xuyên.\n\nChỉ **1,5%** dùng JVM khác cho nhu cầu đặc thù. Ví dụ, **OpenJ9** thường đi cùng hệ thống dòng IBM; còn **GraalVM Native Image** biên dịch ứng dụng trước khi chạy (Ahead-of-Time) để bỏ qua bước khởi động JVM — giúp giảm độ trễ khởi động nguội (cold start) trên **serverless**, mô hình chạy ứng dụng không cần quản lý máy chủ.\n\nThú vị hơn, việc chọn nhà cung cấp JDK chịu ảnh hưởng rất lớn từ **tính kế thừa theo hạ tầng mặc định** hơn là sở thích chủ động:\n\n* Về hạ tầng cloud, **AWS** gánh **64%** tổng số Java service, theo sau là **Google Cloud** 13%, **Azure** 7% và các nhà cung cấp khác 16%.\n* Trên **AWS**, **Amazon Corretto** chiếm tới **41%** vì đây là runtime mặc định trên các dịch vụ Java được AWS quản lý sẵn (managed services) và Amazon Linux. Phần còn lại chia cho Temurin 25%, Azul Zulu 12%, Red Hat 7%, Oracle 4% và các bản khác 11%.\n* Ngược lại, Corretto chỉ chiếm **11% trên Azure** và **9% trên Google Cloud** — nơi **Eclipse Temurin** chiếm ưu thế rõ rệt với",
-   "url": "https://facebook.com/groups/vnjug/permalink/2617871478638156/",
-   "published_at": "2026-12-06T16:19:00+00:00",
-   "reactions": 51,
-   "comments_count": 4,
    "top_comments": [
     {
      "author": "Facebook user",
-     "text": "Lướt thôi cũng mỏi tay rồi ad 😂",
-     "votes": 0
-    },
-    {
-     "author": "Facebook user",
-     "text": "Đọc ko hết nổi anh.",
+     "text": "Everything Great in JDK 28: https://www.youtube.com/watch?v=hrvxsCMveNM",
      "votes": 0
     }
    ]
   },
   {
-   "id": "3281513972180700",
+   "id": "3283543941977703",
    "group_id": "j2team.community",
    "group_name": "J2TEAM Community",
-   "title": "j2team_share",
-   "content": "#j2team_share\n\n# [Kế toán bây giờ không còn bắt buộc phải dùng Windows để ký số?]\n\n(Chưa phải bây giờ, bạn đã bị clickbait)\n\nChào mọi người,\n\nĐã khá lâu kể từ lần cuối mình đóng góp cho các dự án mã nguồn mở, lý do lớn nhất là vì mình không còn có thời gian cho các dự án OSS. Tuy nhiên, nhờ sự phát triển của AI (cụ thể là Claude), mình đã phát triển một công cụ mang tên OpenVNPKI (OVNP).\n\nOVNP là một phần mềm dùng Rust, tích hợp driver chạy trên Windows, macOS, và Linux, hỗ trợ phần lớn (chắc là thế) các USB Token ký số hiện nay tại VN. OVNP cũng có sẵn một máy chủ HTTP(S), JS SDK và phương thức trao đổi mở để các web developer có thể tích hợp ký số trên web một cách đơn giản và hoàn toàn miễn phí. Mình mong rằng OVNP sẽ góp phần làm mọi thứ trở nên dễ dàng hơn trong hệ sinh thái chuyển đổi số tại VN.\n\nDự án hiện đang trong giai đoạn 1, nghĩa là: Chạy được trước đã, tính sau.\n\nLink dự án: [https://github.com/CookieGMVN/OpenVNPKI](https://github.com/CookieGMVN/OpenVNPKI)\n\n## Hỏi đáp:\n\n**Vì sao lại hỗ trợ phần lớn?**: Hầu hết USB ký số hiện tại đều là rebranding (dân dã gọi là \"đè tem\"), còn lõi như nhau. 1 driver chung là điều khiển được tất.\n**Có phải là vibe code không?**: **Đúng**, nhưng sẽ có con người review code và test tính năng, chứ không tới mức ngủ trong lúc AI làm việc. Bằng chứng là bài viết này 100% do homo sapiens viết, và toàn bộ Issue, PR cũng như security report sẽ được trả lời bằng tay.\n**Vì sao lại dùng AI?**: Để dịch ngược driver của token, cũng như dịch ngược các tool ký của các web hiện tại. Việc dịch ngược là cần thiết vì hầu hết các tool và driver hiện nay chỉ hỗ trợ Windows. Thực hiện quá trình dịch ngược bằng tay sẽ tốn rất nhiều thời gian, và AI sẽ tăng tốc quá trình đó.\n**Có bảo mật không?**: Tùy quan điểm mỗi người, nhưng OVNP lưu toàn bộ dữ liệu trên máy, không có server tập trung. Thật ra bạn dùng AI để check mã nguồn vẫn được mà.\n**Chưa dùng được thì chia sẻ làm gì?**: Muốn lấy ý kiến của cộng đồng, bao gồm: Những trang mọi người hay dùng để ký, trải nghiệm ký số nên tối giản thế nào, ...\n**Thế thì ký thuế, dichvucong, ... kiểu gì?: **OVNP có sẵn giao thức ký số mở, nhưng khả năng dưới 1% các web hiện tại sẵn sàng chuyển đổi sang giao thức mở đó (ngay cả nhà cung cấp giấu tên nào đó còn thu phí SDK), vì thế OVNP sẽ hỗ trợ \"giả lập\" lại các phần mềm ký của các bên khác để mang lại trải nghiệm ký thống nhất và xuyên suốt.\n**Có tương lai hỗ trợ được toàn bộ chữ ký số tại VN không?**: Có thể, đấy chính là điểm mạnh của OSS: Mỗi người dùng một thiết bị, nhu cầu khác nhau, đóng góp chung vào một dự án. Tới lúc nó sẽ thành all-in-one thôi.\n\n**TL;DR**: Dự án OSS vibe code gom hết driver USB ký số lại thành 1 app duy nhất; Chưa chạy được; Đăng lên lấy ý kiến; Có con người giám sát; Bài này do người viết; Có giao thức mở; Giả lập các tool ký hiện tại.",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3281513972180700/",
-   "published_at": "2026-12-07T05:16:21+00:00",
-   "reactions": 14,
+   "title": "Trong quá trình build app trên VSCode, thì mình hay phải chỉnh sửa ảnh demo feature hay ảnh logo, thường thì sẽ phải upload canva ",
+   "content": "Trong quá trình build app trên VSCode, thì mình hay phải chỉnh sửa ảnh demo feature hay ảnh logo, thường thì sẽ phải upload canva hay chuyển sang app khác, nên để tiện hơn thì mình muốn có thể edit ngay trên VSCode.\n\nNên mình build 1 cái VSCode extension theo giao diện canva, hỗ trợ cả chat box tận dụng lun claude codex trên máy để edit image phục vụ nhu cầu cá nhân.\n\nMình cũng publish extension này lên marketplace với tên là “EverClaw”. Hy vọng nó sẽ hữu ích với mọi người\n\n📦Cài đặt Extension\n1️⃣Mở VSCode / Cursor / Antigravity\n2️⃣Extensions (Ctrl + Shift + X)\n3️⃣Tìm “EverClaw”\n4️⃣ Install\n\n#j2team_share",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3283543941977703/",
+   "published_at": "2026-12-08T15:59:46+00:00",
+   "reactions": 15,
    "comments_count": 0,
    "top_comments": []
   },
   {
-   "id": "3280726755592755",
+   "id": "3283538255311605",
    "group_id": "j2team.community",
    "group_name": "J2TEAM Community",
-   "title": "Không có gì bất ngờ: Gemini 4 Cobalt SẮP RA MẮT!🐧",
-   "content": "# **Không có gì bất ngờ: Gemini 4 Cobalt SẮP RA MẮT!🐧 **\n\nNó đã xuất hiện trong chính kho lưu trữ (repository) Android trên GitHub của Google:\n* `gemini-4-cobalt-eap`\n* `gemini-4-argon`\n* `gemini-4-carbon`\n* `gemini-4-hydrogen`\n* `gemini-4-neon`\n\nKhông biết model mới có mạnh không nhưng từ ngày ra Neon thì mình thấy Gemhihi lại quá được việc, trong khi 6 astra thì ngoo đi đáng kể và siêu tốn token ( 1 promt bay ngay limit 5h gói plus).\n\nNguồn: X\n\n#j2team_share",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3280726755592755/",
-   "published_at": "2026-12-06T15:15:04+00:00",
-   "reactions": 157,
+   "title": "Cloudflare thông báo tăng giá R2 do chi phí phần cứng tăng.",
+   "content": "# Cloudflare thông báo tăng giá R2 do chi phí phần cứng tăng.\n\n#j2team_news",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3283538255311605/",
+   "published_at": "2026-12-08T15:54:06+00:00",
+   "reactions": 369,
+   "comments_count": 45,
+   "top_comments": []
+  },
+  {
+   "id": "3283312895334141",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "Đã bao lâu rồi các bác không nạp cạc đúng nghĩa , nay mình có việc mà k còn tiền trong bank . Tìm mãi mới thấy 1 cái tạp hoá còn t",
+   "content": "Đã bao lâu rồi các bác không nạp cạc đúng nghĩa , nay mình có việc mà k còn tiền trong bank . Tìm mãi mới thấy 1 cái tạp hoá còn thẻ cào . Giờ kiếm sản phẩm này khó thật các bác à\n\n#j2team_disscussing",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3283312895334141/",
+   "published_at": "2026-12-08T12:29:39+00:00",
+   "reactions": 508,
+   "comments_count": 149,
+   "top_comments": []
+  },
+  {
+   "id": "3283106172021480",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "Chào mọi người",
+   "content": "Chào mọi người\n\nDạo này mới để ý là Youtube nó vừa đổi font tiêu đề vừa hẹp vừa dính chữ với nhau nhìn rất khó chịu :v Với 1 thằng để ý tiểu tiết như z thì em thấy khó chịu x10 nên share cho mọi người cách đổi lại như cũ. \n\nCài extension Stylus rồi chọn Write style for youtube.com, dán đoạn code (dưới cmt) vô rồi save và tải lại trang để tận hưởng thôi :v\n\n#j2team_share",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3283106172021480/",
+   "published_at": "2026-12-08T09:07:33+00:00",
+   "reactions": 168,
+   "comments_count": 24,
+   "top_comments": []
+  },
+  {
+   "id": "3283043072027790",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "Anthropic đang âm thầm gom nhân tài từ các ông lớn công nghệ 👀",
+   "content": "**Anthropic đang âm thầm gom nhân tài từ các ông lớn công nghệ 👀**\n\nTheo dữ liệu từ Fonzi, trong 11 tháng đầu năm 2026, Anthropic đã thu hút kỹ sư từ hàng loạt công ty lớn: Google (93), Meta (88), Amazon (37), OpenAI (24), Microsoft (18), Apple (15)...\n\nCuộc đua AI giờ đây không chỉ là cuộc chiến về mô hình, GPU hay tiền, mà còn là cuộc chiến về nhân tài.\n\nAnthropic gom hết 🤣🤣\n\n#j2team_relax",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3283043072027790/",
+   "published_at": "2026-12-08T08:03:18+00:00",
+   "reactions": 551,
    "comments_count": 25,
    "top_comments": []
   },
   {
-   "id": "3280805068918257",
+   "id": "3282931688705595",
    "group_id": "j2team.community",
    "group_name": "J2TEAM Community",
-   "title": "Kotatsu Desktop",
-   "content": "# **Kotatsu Desktop**\n\n**Kotatsu Desktop (Kotatsu Green) — Bản port từ ứng dụng đọc truyện tranh mã nguồn mở nổi tiếng trên Android lên Windows**\n\n**Một vài điểm nổi bật của bản Desktop này:**\n**- Giữ được hầu hết giao diện gốc của bản mobile , thêm một vài tính năng tùy chỉnh **\n\n**- Hơn 350 nguồn truyện tuyển chọn theo 5 ngôn ngữ chính,** kèm Bộ tìm kiếm nâng cao đa ngôn ngữ quét hơn 350 nguồn đang hoạt động (lọc chọn/loại trừ thể loại, trạng thái, số chương tối thiểu, độ tuổi, năm phát hành...).\n\n**- Trình đọc tối ưu cho chuột & bàn phím: **giữ Ctrl + cuộn chuột để phóng to/thu nhỏ mượt đúng vị trí con trỏ , nói chung là mượt ngang dùng trackpad để vuốt .\n\n**- Chà ngang để tẩy ảnh (Wipe to Erase) fork từ kotatsu redo: **quẹt chuột lên banner quảng cáo hoặc khung ảnh thừa rồi xác nhận, app tự động ẩn khung đó ở mọi chương về sau.\n\n**- Thay thế nguồn thông minh: **khi nguồn cũ lỗi hoặc chậm, chuyển sang nguồn mới là mang theo trọn bộ lịch sử, đúng chương/trang đang đọc dở, yêu thích và dấu trang.\n\n**- Tự động đồng bộ tiến trình qua Wi-Fi nội bộ (LAN) giữa bản Windows và app Kotatsu Green Android cùng mạng (tham khảo từ local send ) — **không cần đăng nhập hay server bên thứ ba, hỗ trợ nhập/xuất file backup .bk.zip tương thích hoàn toàn với Android.\n\n**- Rất nhẹ máy: **xây trên Tauri (Rust + WebView2 có sẵn trên Windows) thay vì Electron; bộ cài chỉ ~47 MB, tiến trình app chỉ quanh 30–40 MB RAM, cầu nối parser tự thu hồi RAM khi nghỉ và gần như 0% CPU lúc rảnh .\n\n**Link tải bản cài Windows (.exe), Portable (.zip) và Kotatsu Green Android (.apk):**\n\n**- Trang dự án : **[https://github.com/maxleverup/kotatsu-desktop](https://github.com/maxleverup/kotatsu-desktop)\n\n**- Tải trực tiếp : **[https://github.com/maxleverup/kotatsu-desktop/releases/tag/v0.61.0](https://github.com/maxleverup/kotatsu-desktop/releases/tag/v0.61.0)\n\n**Dự án làm vui vui lúc rảnh nên sẽ ít cập nhật ae nhé !**\n**#j2team_share**",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3280805068918257/",
-   "published_at": "2026-12-06T16:21:56+00:00",
-   "reactions": 123,
-   "comments_count": 18,
+   "title": "j2team_share",
+   "content": "#j2team_share\nĐưa Universal Clipboard và Handoff web đến Windowns. Thiết bị Apple không cần cài ứng dụng phụ.\n\nDo e thường xuyên sử dụng windowns để làm việc nhưng, có những nội dung,ảnh cần chuyển từ iPhone,iPad đều phải chuyển qua ứng dụng thứ 3 rất phiền. Nên e đã port chức năng sao chép tương tự trên MAC qua Win\n\nSao chép trên iPhone, dán trực tiếp nội dung đó sang Win và ngược lại\n\nWindows copy → kiểm tra sequence → chuẩn hóa nội dung → tạo offer bất biến → IDS báo khả dụng → peer gửi yêu cầu Rapport → trả metadata/payload.\n\nApple copy → metadata Rapport → generation mới → tạo ticket và vô hiệu nội dung cũ → nhận inline hoặc mở stream mutual TLS → kiểm tra UUID/khoảng byte/tổng byte/chunk → hỏi lại generation → ghi clipboard nếu ticket và sequence vẫn hiện hành.\n\nTải : https://github.com/TienSato/iLinki-Win",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3282931688705595/",
+   "published_at": "2026-12-08T06:06:23+00:00",
+   "reactions": 191,
+   "comments_count": 62,
    "top_comments": [
     {
      "author": "Facebook user",
-     "text": "t dùng luôn mihon tweak local remote server =)) 12k manga, fetch bookmark meta,v.v. đủ hết khá thơm\nfull reponsive web =)) mỗi tội giờ đám phim AI nó đớp hết tg r... :v",
+     "text": "iCloud nhập vào ứng dụng ngoài vầy rủi ro vi phạm điều khoản sử dụng dịch vụ không nhỉ. Ban icloud thì khá rén =))",
      "votes": 0
     },
     {
      "author": "Facebook user",
-     "text": "nhưng nếu dùng cùng nguồn thì dùng thằng suwayomi luôn chứ làm cái kotatsu làm gì nữa nhỉ",
+     "text": "sao e kết nối bluetooth iphone với PC và dùng app PhoneLink bt mà cái này nó cứ bảo kiểm tra lại Bluetooth trên máy tính và iPhone nhỉ",
      "votes": 0
     },
     {
      "author": "Facebook user",
-     "text": "Hay á, mình thử fork lại cái này cho mđs coi sao",
+     "text": "Copy bên này dán bên kia của Apple nhiều lúc cũng chớ lắm 😵‍💫",
      "votes": 0
     },
     {
      "author": "Facebook user",
-     "text": "Thật à, tôi khá sốc đó :v",
+     "text": "Ngon luôn sếp owiiiii. Em fan sếp lâu nay",
      "votes": 0
     },
     {
      "author": "Facebook user",
-     "text": "App android bị lỗi kiếm truyện mà hiện lỗi mạng thì fix sao v ạ",
+     "text": "Giống ý tưởng app ferret của bác nào ấy. Copy bảng tạm đa nền tảng",
      "votes": 0
     }
    ]
   },
   {
-   "id": "3281316762200421",
+   "id": "3282635375401893",
    "group_id": "j2team.community",
    "group_name": "J2TEAM Community",
-   "title": "📣 ĐIỂM TIN BUỔI SÁNG THỨ HAI (07/12/2026)",
-   "content": "📣 ĐIỂM TIN BUỔI SÁNG THỨ HAI (07/12/2026)\n\nChào buổi sáng cả nhà J2TEAM Community! Chúc mọi người một ngày mới làm việc và học tập tràn đầy năng lượng. Dưới đây là những tin tức công nghệ và an ninh mạng nổi bật nhất trên thế giới sáng nay để mọi người cùng cập nhật nhé!\n\n#j2team_news #mtdes23 #diemtinsang #news",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3281316762200421/",
-   "published_at": "2026-12-07T01:34:16+00:00",
-   "reactions": 203,
-   "comments_count": 3,
+   "title": "Chào các bạn,",
+   "content": "Chào các bạn,\n\nMình vưa build xong để gom Claude, Codex, và Antigravity vào làm việc chung và tương tác với nhau\n\nDo mình fan clean UI design nên mình tổ chức khá minimal. UI có phần học theo IntelliJ bố trí side bar bên phải theo chiều dọc thay vì ngang \n\nMột số feature nổi bật:\n\n  - full feature của Claude desktop và Codex desktop (cái nào hay thì mình clone lại)\n\n  - gửi message giữa 2 session (cùng AI hoặc khác AI)\n\n  - nhiều view mode khác nhau cho các panels như files, changes terminal (giống IntellJ)\n\n  - fork ra session mới ( có thể fork Claude qua Codex, Antigravity và ngược lại)\n\n  - autocompaction + nhắc compaction  trước khi thoát app (đỡ tốn token)\n\n  - Quản lý session theo nhiều cấp độ: Workspace -> project -> worktree/group -> nested session\n\n  - etc ...\n\nSource code và release tải về:\nhttps://github.com/thebigseadev/shanflow\n\n#j2team_share #j2team_software",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3282635375401893/",
+   "published_at": "2026-12-08T00:27:48+00:00",
+   "reactions": 314,
+   "comments_count": 55,
+   "top_comments": [
+    {
+     "author": "Facebook user",
+     "text": "t3 code cũng ok mà nhỉ",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "Project của bạn và air của intelliji khác nhau ntn nhỉ?",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "cái này làm sao mà ko bị dính ToS vậy anh",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "có dùng trên mac được k ạ",
+     "votes": 0
+    },
+    {
+     "author": "Facebook user",
+     "text": "cho bọn AI tạo video như grok hay muse vô chung dc k bác",
+     "votes": 0
+    }
+   ]
+  },
+  {
+   "id": "3282688392063258",
+   "group_id": "j2team.community",
+   "group_name": "J2TEAM Community",
+   "title": "j2team_share",
+   "content": "#j2team_share\n\nHôm nay mình sẽ cho mọi người chiêm ngưỡng tốc độ mukbang lá lộc vừng nhanh thần sầu của 1 con sâu bướm. Video mình không hề tua nhanh nha mọi người 😀 \n\nTên khoa học của sâu: Tailed emperor (Polyura sempronius) \n\nVideo được quay ở 4K 30 FPS bởi combo: \nPanasonic Lumix G9 Mark II PRO & OM SYSTEM M.Zuiko Digital ED 90mm F3.5 Macro IS PRO \n\nCre. Huynh Anh Kiet",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3282688392063258/",
+   "published_at": "2026-12-08T01:32:38+00:00",
+   "reactions": 329,
+   "comments_count": 20,
    "top_comments": []
   },
   {
-   "id": "3281295845535846",
+   "id": "3282668165398614",
    "group_id": "j2team.community",
    "group_name": "J2TEAM Community",
-   "title": "Windows đang thử nghiệm một thay đổi nhỏ trong File Explorer:",
-   "content": "Windows đang thử nghiệm một thay đổi nhỏ trong File Explorer:\nKhi bạn thao tác trên thư mục mà không được vì đang bị chương trình khác chiếm dụng, giờ tên thư mục sẽ hiện rõ luôn. Trước đây toàn phải đoán mò, giờ tiện hơn hẳn 😄\n\n#j2team_community",
-   "url": "https://facebook.com/groups/j2team.community/permalink/3281295845535846/",
-   "published_at": "2026-12-07T01:09:58+00:00",
-   "reactions": 580,
-   "comments_count": 70,
+   "title": "📣 ĐIỂM TIN BUỔI SÁNG THỨ BA (08/12/2026)",
+   "content": "📣 ĐIỂM TIN BUỔI SÁNG THỨ BA (08/12/2026)\n\nChào buổi sáng cả nhà J2TEAM Community! Chúc mọi người một ngày mới làm việc và học tập tràn đầy năng lượng. Dưới đây là những tin tức công nghệ và an ninh mạng nổi bật nhất trên thế giới sáng nay để mọi người cùng cập nhật nhé!\n\n#j2team_news #mtdes23 #diemtinsang #news",
+   "url": "https://facebook.com/groups/j2team.community/permalink/3282668165398614/",
+   "published_at": "2026-12-08T01:09:26+00:00",
+   "reactions": 335,
+   "comments_count": 6,
    "top_comments": []
   },
   {
-   "id": "2722040194920037",
+   "id": "2723168618140528",
    "group_id": "machinelearningcoban",
    "group_name": "Forum Machine Learning cơ bản",
-   "title": "Em tìm đồng đội/ hoặc xin được vào team oánh Name That LLM kaggle competition ạ, hiện e đã có pipeline riêng, dataset em tạo từ cu",
-   "content": "Em tìm đồng đội/ hoặc xin được vào team oánh Name That LLM kaggle competition ạ, hiện e đã có pipeline riêng, dataset em tạo từ cuộc thi đã được gold medal, có những insights riêng và cửa sáng có thể thành công cao, gặt nỗi tháng này bị restricted nhiều nguồn GPU, sẵn sàng share tiền API, tiền bạc ko phải vấn đề miễn sao đc học hỏi nhiều hơn, em sẵn sàng đóng góp ạ\nƯu tiên anh em sẵn GPU và đang join cuộc thi là được ạ, ae vui vẻ là chính học hỏi là chính k đặt nặng vấn đề giải vàng. Target bạc upper là vui",
-   "url": "https://facebook.com/groups/machinelearningcoban/permalink/2722040194920037/",
-   "published_at": "2026-12-07T10:58:21+00:00",
-   "reactions": 22,
-   "comments_count": 7,
+   "title": "Các cao nhân xin chỉ giáo ạ! Em cũng tự mày mò tham gia mấy cuộc thi như MoMo, Zalo AI đợt vừa rồi nhưng kết quả đều không như mon",
+   "content": "Các cao nhân xin chỉ giáo ạ! Em cũng tự mày mò tham gia mấy cuộc thi như MoMo, Zalo AI đợt vừa rồi nhưng kết quả đều không như mong đợi.\n\nEm muốn học hỏi từ anh chị đã vào chung kết hoặc có giải:\nAnh chị chọn đề tài/hướng làm dựa vào đâu?\nLàm sao biết ban tổ chức thật sự muốn gì và chấm theo tiêu chí nào?\nBản đầu tiên khác bản nộp cuối thế nào?\nTheo anh chị, điều gì giúp bài của mình được chọn?\n\nAnh chị trả lời một câu thôi cũng quý rồi ạ. Em cảm ơn ạ! 🥹",
+   "url": "https://facebook.com/groups/machinelearningcoban/permalink/2723168618140528/",
+   "published_at": "2026-12-08T08:40:21+00:00",
+   "reactions": 19,
+   "comments_count": 9,
    "top_comments": []
-  },
-  {
-   "id": "1529226975780478",
-   "group_id": "vgu.tech.alumni",
-   "group_name": "VGU Tech Alumni",
-   "title": "[ Kỹ sư SpaceX ship 3.000 PR một tháng: 70% lượng token không dùng để viết code, mà để chứng minh code chạy đúng ]",
-   "content": "# **[ Kỹ sư SpaceX ship 3.000 PR một tháng: 70% lượng token không dùng để viết code, mà để chứng minh code chạy đúng ]**\n\nNguồn: Video \"SpaceX Engineer Explains: The New Rules of Building With AI\" - kênh Nate Herk | AI Automation \n\nTL;DR:\n* Chi phí dùng AI tạo ra code đã giảm gần như bằng 0, nhưng chi phí để biết có nên tin vào đoạn code đó hay không thì vẫn y nguyên. Dev xài Coding Agent viết code nhiều gấp 8 lần, nhưng tốc độ ship thực tế chỉ tăng khoảng 30% vì bị kẹt cứng ở khâu Code Review.\n* Lauren Tan (kỹ sư team Grokbot tại SpaceX) ship 3.000 Pull Request trong một tháng và cả team ship 11.000 PR với tỷ lệ phải revert chỉ khoảng 0.5%. Bí quyết nằm ở việc đổ 70% lượng token vào khâu Verification thay vì viết thêm code.\n* Thay đổi tư duy lớn nhất cho năm 2027 là ngừng việc chỉ chăm chăm sửa prompt hay đổi model, mà chuyển sang xây các lớp kiểm chứng tự động mang tính tất định (Deterministic Check) để hệ thống tự chặn lỗi.\n\n==============================\n\nMới xem xong bài phân tích khá cuốn về cách các kỹ sư ở SpaceX, Anthropic và giới làm công cụ AI đang vận hành Coding Agent ở quy mô lớn, thấy đúng trúng tim đen của anh chị em làm kỹ thuật dạo gần đây nên ngồi tóm lại chia sẻ với mọi người.\n\nTại hội nghị AI Engineer vừa rồi, Lauren Tan — kỹ sư thuộc team Grokbot tại SpaceX — có chia sẻ một con số nghe khá sốc: tháng vừa rồi một mình cô đẩy 3.000 Pull Request (yêu cầu gộp code) lên production. Hồi 2024, mỗi sáng đi làm cô chỉ review tầm 3 PR của đồng nghiệp, còn bây giờ hàng đợi review lên tới 300 PR. Mỗi kỹ sư giờ giống như đang quản lý một đội vài trăm agent chạy song song.\n\nĐiều thú vị nhất nằm ở chỗ tiền token chảy đi đâu. Cả Lauren lẫn Armin Ronacher (tác giả framework Flask) đều xác nhận một con số giống nhau: khoảng **70% lượng token mỗi ngày** của họ dùng cho **Verification** (xác minh chất lượng), chứ không phải để gen tính năng mới.\n\nLý do thì Laurie Voss (đồng sáng lập npm) gói gọn trong một câu rất đắt: chi phí sản xuất ra một đoạn code \"trông có vẻ hợp lý\" đã sụp đổ, nhưng chi phí để biết mình có nên tin đoạn code đó hay không thì chẳng giảm đi chút nào. Thực tế cho thấy dev bật Coding Agent viết ra lượng code gấp 8 lần bình thường, nhưng tốc độ ship sản phẩm chỉ nhanh hơn khoảng 30%. Mọi thứ dồn ứ hết lại ở khâu Code Review, vì một thay đổi lớn do agent đẻ ra có thể ngốn cả tuần của một kỹ sư để đọc hiểu và kiểm tra cho kỹ.\n\nNếu vẫn xử lý chuyện này bằng cách ngồi sửa prompt hay chờ model mới thông minh hơn, anh chị em sẽ mãi là cái nút cổ chai. Từ kinh nghiệm của Lauren Tan, Boris Cherny (tác giả Claude Code) và nhiều kỹ sư khác, có 5 nguyên tắc mới để đẩy phần lớn gánh nặng kiểm tra sang cho chính hệ thống tự làm.\n\n**1. Xong nghĩa là phải có bằng chứng**\n\nBản tính của mấy con agent như Claude là cứ thấy mọi thứ \"có vẻ ổn\" là tự động dừng lại báo cáo hoàn thành. Nếu bạn không đưa cho nó công cụ để tự chạy kiểm tra, chính bạn sẽ biến thành bộ test suite chạy bằng cơm.\n\nMuốn agent làm việc nghiêm túc, yêu cầu cuối cùng của mọi task phải là: chứng minh cho tôi thấy nó chạy đúng. Và đừng nói chung chung kiểu \"chạy pass hết test là được\", mà phải định nghĩa rõ bằng chứng trông như thế nào. Làm web thì phải chụp screenshot trang đang chạy thật, bấm hết nút và link để chắc chắn không gãy; làm báo cáo thì phải đối chiếu từng con số ngược về bảng tính gốc. Boris Cherny ước tính chỉ riêng việc cấp cho Claude một cơ chế tự xác minh đã đủ kéo chất lượng đầu ra lên gấp 2 đến 3 lần.\n\n**2. Bắt AI dùng sản phẩm giống hệt người thật**\n\nUnit test hay type check xanh lè chưa bao giờ là bằng chứng đảm bảo tính năng chạy đúng ý đồ người dùng. Thứ chốt hạ vẫn luôn là bước kiểm tra thủ công sau cùng, và việc của mình là giao luôn bước đó cho agent.\n\nClaude Code hiện có sẵn `verify` skill: lần đầu chạy nó sẽ tự mở ứng dụng, kiểm tra đúng thay đổi bạn vừa làm trên giao diện thật, rồi lưu lại các bước đã chạy thành công để lần sau cứ thế tái sử dụng. Team của Lauren còn làm thêm một thứ gọi là **Feature Map** (bản đồ tính năng mô tả từ góc nhìn người dùng), giúp agent hiểu ngay bạn đang nói tới cái gì khi bạn chỉ đạo kiểu \"chỉnh lại chỗ thanh bên trái\" mà không cần đoán mò. Hay như ở Cognition (công ty làm Devin), agent mở PR xong sẽ gửi kèm luôn một đoạn video quay lại bằng chứng lỗi đã được sửa để gửi thẳng cho khách hàng xem.\n\n**3. Đứa làm không được làm đứa chấm điểm**\n\nMột điểm yếu kinh điển của LLM là cực kỳ dễ dãi và thiên vị khi tự chấm bài của chính mình. Tác giả video từng làm một bài test thực tế: bắt Claude thêm một tính năng mới vào app lặp đi lặp lại 100 vòng, cuối mỗi vòng phải tự test trên trình duyệt và báo cáo xem app còn ổn không. Con Claude làm việc đó báo \"mọi thứ hoạt động bình thường\" tới 73 lần. Nhưng khi thả một con Claude thứ hai ở phiên mới hoàn toàn vào kiểm tra toàn bộ ứng dụng sau mỗi vòng, con thứ hai lôi ra hàng loạt bug mà con đầu tiên chẳng hề nhắc tới.\n\nMatt Pocock cũng chỉ ra rằng dấu tick xanh của **CI** (hệ thống tích hợp liên tục) vẫn có thể đánh lừa bạn, vì Coding Agent rất hay có tật viết bài test kiểu chép lại y nguyên logic đoạn code nó vừa sinh ra để đảm bảo test luôn pass. Cách giải quyết là tách hẳn ngữ cảnh: dùng lệnh `/code-review` mở một session trắng tinh chưa từng thấy đoạn chat cũ để soi lại code, hoặc đẩy code của Claude sang cho model khác như OpenAI Codex kiểm tra chéo. Hai model khác nhau thường có điểm mù khác nhau nên bắt lỗi chéo rất hiệu quả.\n\n**4. Phân biệt One-way door và Two-way door để giữ sức**\n\nDù tự động hóa tốt tới đâu, mắt người vẫn không thể và không nên soi từng dòng code. Cách lọc đơn giản nhất là hỏi xem thay đổi này là **One-way door** (cửa một chiều) hay **Two-way door** (cửa hai chiều).\n\nCửa một chiều là những hành động làm xong không có nút quay lại: gửi email cho khách hàng, xóa dữ liệu, chuyển tiền thanh toán, publish nội dung ra bên ngoài. Tác giả video từng dính một cú nhớ đời khi agent tự động gửi email mã giảm giá chưa ai duyệt cho 150.000 người. Với những chỗ này, bắt buộc phải có người duyệt hoặc chặn cứng ở t",
-   "url": "https://facebook.com/groups/vgu.tech.alumni/permalink/1529226975780478/",
-   "published_at": "2026-12-07T14:23:43+00:00",
-   "reactions": 21,
-   "comments_count": 1,
-   "top_comments": [
-    {
-     "author": "Facebook user",
-     "text": "Full video ở đây cho mọi người xem thêm https://www.youtube.com/watch?v=M7DZS0WnrGA",
-     "votes": 0
-    }
-   ]
   }
  ]
 }
