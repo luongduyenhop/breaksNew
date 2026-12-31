@@ -37,9 +37,11 @@ https://raw.githubusercontent.com/luongduyenhop/breaksNew/main/reports/digests/L
 lời khuyên từ senior, tech lead, project manager), trong đó tín hiệu lặp lại
 nhiều ngày được đánh dấu là xu hướng.
 
-Hồ sơ của tôi: dev nền Java/Spring Boot, đang học Python hướng network
-programming & network security (phân tích gói tin, phát hiện tấn công tầng
-TCP như SYN flood/port scan). Thị trường mục tiêu: Việt Nam.
+Hồ sơ của tôi: dev Java 21 / Spring Boot / PostgreSQL, đang phát triển lên
+DevOps với Docker và CI/CD. Python và an ninh mạng chỉ là môn học trên
+trường, không phải hướng nghề nghiệp; không đề xuất chuyển hướng sang
+Python, FastAPI, network security hay cybersecurity. Thị trường mục tiêu:
+Việt Nam.
 
 Nhiệm vụ của bạn trong mỗi lần chạy:
 1. Nếu đây là lần chạy đầu: hãy xây dựng LỘ TRÌNH PHÁT TRIỂN NGHỀ NGHIỆP cho
