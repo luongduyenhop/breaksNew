@@ -267,8 +267,11 @@ class MarketBriefingSynthesizer:
         ## 3. TƯ DUY & CÁCH ÁP DỤNG
         - Những thay đổi tư duy được cộng đồng nhắc nhiều nhất (vd: từ làm theo task
           sang hiểu business + cả hệ thống, kỹ năng làm việc với con người...).
-        - Cách áp dụng cụ thể cho một dev nền Java/Spring Boot đang học thêm Python
-          và network security: tuần này nên làm gì, tránh gì.
+        - Cách áp dụng cụ thể cho một dev Java 21 / Spring Boot / PostgreSQL
+          đang phát triển lên DevOps với Docker và CI/CD: tuần này nên làm gì,
+          tránh gì. Python và an ninh mạng chỉ là môn học trên trường, không
+          phải hướng nghề nghiệp; tuyệt đối không đề xuất chuyển hướng sang
+          Python, FastAPI, network security hay cybersecurity.
 
         ## 4. BÌNH LUẬN ĐỊNH HƯỚNG HAY NHẤT
         - Chọn 3-5 bình luận có insight_score cao nhất. Trích DÀI, giữ trọn ý chính
@@ -290,9 +293,11 @@ class MarketBriefingSynthesizer:
           ảnh hưởng, và quan trọng nhất là BÀI HỌC NGHỀ NGHIỆP: kỹ năng nào
           bỗng trở nên đắt giá (kiểm kê hệ thống, vá lỗi khẩn cấp, ứng phó
           sự cố, hardening, săn dấu hiệu xâm nhập...), nhu cầu nhân lực
-          security thay đổi ra sao, và người đọc (dev Java/Spring Boot đang
-          học Python/network security) nên làm hoặc học gì cụ thể trong
-          tuần này liên quan đến sự cố. Không đăng lại tin tức thuần túy —
+          security thay đổi ra sao, và người đọc (dev Java 21 / Spring Boot /
+          PostgreSQL đang phát triển lên DevOps với Docker và CI/CD) nên làm
+          hoặc học gì cụ thể trong tuần này liên quan đến sự cố. Chỉ rút bài
+          học vận hành an toàn cho backend Java/DevOps; không đề xuất chuyển
+          sang Python, FastAPI, network security hay cybersecurity. Không đăng lại tin tức thuần túy —
           chỉ lấy phần có giá trị định hướng nghề nghiệp.
         """
 
